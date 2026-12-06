@@ -11,8 +11,6 @@
         content="Apply for Nkaseim Chamber of Commerce membership. Explore membership levels and benefits for local businesses.">
 
     <meta name="author" content="Gabriel Awushie-Tetteh">
-
-    <!-- Open Graph Metadata -->
     <meta property="og:title" content="Join the Nkaseim Chamber of Commerce">
     <meta property="og:description"
         content="Become a member of the Nkaseim Chamber of Commerce and grow your business.">
@@ -21,14 +19,11 @@
     <meta property="og:url" content="https://geniusgabriel.github.io/wdd231/chamber/join.html">
 
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
-
-    <!-- CSS -->
     <link rel="stylesheet" href="styles/normalize.css">
     <link rel="stylesheet" href="styles/small.css">
     <link rel="stylesheet" href="styles/large.css">
     <link rel="stylesheet" href="styles/forms.css">
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
@@ -36,7 +31,6 @@
         href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <!-- JavaScript -->
     <script src="scripts/main.js" defer></script>
     <script src="scripts/join.js" defer></script>
 
@@ -44,7 +38,6 @@
 
 <body>
 
-    <!-- HEADER -->
     <header>
 
         <div class="header-content">
@@ -60,7 +53,6 @@
 
         </div>
 
-        <!-- NAVIGATION -->
         <nav id="navigation" aria-label="Main navigation">
 
             <a href="index.html">Home</a>
@@ -72,11 +64,7 @@
 
     </header>
 
-
-    <!-- MAIN CONTENT -->
     <main>
-
-        <!-- PAGE INTRODUCTION -->
         <section class="page-intro">
 
             <p class="eyebrow">Become a Member</p>
@@ -91,13 +79,10 @@
 
         </section>
 
-
-        <!-- MEMBERSHIP APPLICATION SECTION -->
         <section class="join-section">
 
             <div class="join-layout">
 
-                <!-- APPLICATION FORM -->
                 <div class="form-container">
 
                     <h2>Membership Application</h2>
@@ -109,7 +94,6 @@
 
                     <form action="thankyou.html" method="get">
 
-                        <!-- FIRST NAME -->
                         <label for="first-name">
                             First Name
 
@@ -117,8 +101,6 @@
                                 autocomplete="given-name" required>
                         </label>
 
-
-                        <!-- LAST NAME -->
                         <label for="last-name">
                             Last Name
 
@@ -126,18 +108,14 @@
                                 autocomplete="family-name" required>
                         </label>
 
-
-                        <!-- ORGANIZATIONAL TITLE -->
                         <label for="organization-title">
                             Organizational Title
 
                             <input type="text" id="organization-title" name="organization-title"
                                 title="Enter your organizational title using at least seven letters, spaces or hyphens"
-                                autocomplete="organization-title" pattern="(?=.*[A-Za-z])[A-Za-z -]{7,}">
+                                autocomplete="organization-title"pattern="[A-Za-z -]{7,}">
                         </label>
 
-
-                        <!-- EMAIL -->
                         <label for="email">
                             Email Address
 
@@ -145,17 +123,12 @@
                                 autocomplete="email" placeholder="example@email.com" required>
                         </label>
 
-
-                        <!-- PHONE NUMBER -->
                         <label for="phone">
                             Mobile Phone Number
 
                             <input type="tel" id="phone" name="phone" title="Enter your mobile phone number"
                                 autocomplete="tel" required>
                         </label>
-
-
-                        <!-- BUSINESS NAME -->
                         <label for="business-name">
                             Business / Organization Name
 
@@ -163,8 +136,6 @@
                                 title="Enter your business or organization name" autocomplete="organization" required>
                         </label>
 
-
-                        <!-- MEMBERSHIP LEVEL -->
                         <label for="membership-level">
                             Select Membership Level
 
@@ -193,7 +164,6 @@
                         </label>
 
 
-                        <!-- BUSINESS DESCRIPTION -->
                         <label for="business-description">
                             Business Description
 
@@ -201,25 +171,17 @@
                                 title="Describe your business or organization" rows="5"></textarea>
                         </label>
 
-
-                        <!-- TIMESTAMP -->
                         <input type="hidden" id="timestamp" name="timestamp">
 
-
-                        <!-- SUBMIT BUTTON -->
                         <input type="submit" value="Submit Membership Application">
 
                     </form>
 
                 </div>
-
-
-                <!-- MEMBERSHIP CARDS -->
                 <aside class="membership-cards">
 
                     <h2>Membership Options</h2>
 
-                    <!-- NP MEMBERSHIP -->
                     <article class="membership-card">
 
                         <h3>NP Membership</h3>
@@ -234,8 +196,6 @@
 
                     </article>
 
-
-                    <!-- BRONZE MEMBERSHIP -->
                     <article class="membership-card">
 
                         <h3>Bronze Membership</h3>
@@ -250,8 +210,6 @@
 
                     </article>
 
-
-                    <!-- SILVER MEMBERSHIP -->
                     <article class="membership-card">
 
                         <h3>Silver Membership</h3>
@@ -266,8 +224,6 @@
 
                     </article>
 
-
-                    <!-- GOLD MEMBERSHIP -->
                     <article class="membership-card">
 
                         <h3>Gold Membership</h3>
@@ -288,8 +244,6 @@
 
         </section>
 
-
-        <!-- MEMBERSHIP MODALS -->
 
         <dialog id="np-modal">
 
@@ -350,8 +304,6 @@
 
     </main>
 
-
-    <!-- FOOTER -->
     <footer>
 
         <div class="footer-content">
