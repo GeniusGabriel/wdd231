@@ -1,11 +1,4 @@
-/* =========================================
-   NKASEIM CHAMBER OF COMMERCE
-   LARGE.CSS - TABLET AND DESKTOP
-========================================= */
-
 @media screen and (min-width: 700px) {
-
-    /* HEADER AND NAVIGATION */
 
     header {
         padding: 1rem;
@@ -31,13 +24,9 @@
         padding: 0.8rem 1.2rem;
     }
 
-    /* PAGE INTRODUCTION */
-
     .page-intro h1 {
         font-size: 3rem;
     }
-
-    /* HOMEPAGE HERO */
 
     .hero {
         display: grid;
@@ -61,14 +50,10 @@
         font-size: 2.8rem;
     }
 
-    /* UPCOMING EVENTS */
-
     .events-container {
         grid-template-columns: repeat(2, 1fr);
         gap: 1.5rem;
     }
-
-    /* WEATHER INFORMATION */
 
     .weather-container {
         display: grid;
@@ -141,10 +126,6 @@
 
 }
 
-/* =========================================
-   LARGE DESKTOP SCREENS
-========================================= */
-
 @media screen and (min-width: 1100px) {
 
     .hero-content h1 {
@@ -158,6 +139,47 @@
     .events-section,
     .weather-section {
         padding: 3rem 0;
+    }
+
+}
+/* TABLET: TWO COLUMNS */
+@media screen and (min-width: 768px) {
+    .discover-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+            "card1 card2"
+            "card3 card4"
+            "card5 card6"
+            "card7 card8";
+        gap: 2rem;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+}
+
+/* DESKTOP: THREE COLUMNS */
+@media screen and (min-width: 1100px) {
+    .discover-grid {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-areas:
+            "card1 card2 card3"
+            "card4 card5 card6"
+            "card7 card8 .";
+    }
+}
+@media screen and (min-width: 641px) and (hover: hover) {
+
+    .discover-grid figure {
+        overflow: hidden;
+        border-radius: 8px;
+    }
+
+    .discover-grid img {
+        transition: transform 0.4s ease;
+    }
+
+    .discover-grid img:hover {
+        transform: scale(1.05);
     }
 
 }

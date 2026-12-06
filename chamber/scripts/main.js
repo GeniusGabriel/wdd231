@@ -1,7 +1,4 @@
-
-// ======================================
-// MOBILE NAVIGATION
-// ======================================
+// MOBILE NAVIGATION MENU TOGGLE
 
 const menuButton = document.querySelector("#menu-button");
 const navigation = document.querySelector("#navigation");
@@ -16,9 +13,7 @@ if (menuButton && navigation) {
   });
 }
 
-// ======================================
 // AUTOMATIC COPYRIGHT YEAR
-// ======================================
 
 const currentYear = document.querySelector("#current-year");
 
@@ -26,10 +21,7 @@ if (currentYear) {
   currentYear.textContent = new Date().getFullYear();
 }
 
-// ======================================
 // LAST MODIFIED DATE
-// ======================================
-
 const lastModified = document.querySelector("#last-modified");
 
 if (lastModified) {

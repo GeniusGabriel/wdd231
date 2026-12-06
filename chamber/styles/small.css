@@ -1,8 +1,3 @@
-/* =========================================
-   NKASEIM CHAMBER OF COMMERCE
-   SMALL.CSS - MOBILE FIRST STYLES
-========================================= */
-
 /* ROOT VARIABLES */
 :root {
     --primary-color: #14532D;
@@ -20,7 +15,6 @@
     --max-width: 1200px;
 }
 
-/* GENERAL STYLES */
 * {
     box-sizing: border-box;
 }
@@ -58,7 +52,6 @@ main {
     padding: 1rem;
 }
 
-/* HEADER */
 header {
     background: var(--primary-color);
     color: white;
@@ -101,7 +94,6 @@ header {
     cursor: pointer;
 }
 
-/* MOBILE NAVIGATION */
 nav {
     display: none;
     flex-direction: column;
@@ -127,7 +119,6 @@ nav a.active {
     color: var(--primary-dark);
 }
 
-/* PAGE INTRODUCTION */
 .page-intro {
     text-align: center;
     padding: 2.5rem 1rem;
@@ -152,7 +143,6 @@ nav a.active {
     font-size: 0.8rem;
 }
 
-/* HOMEPAGE HERO */
 .hero {
     padding: 1rem 0;
 }
@@ -194,7 +184,6 @@ nav a.active {
     color: white;
 }
 
-/* UPCOMING EVENTS */
 .events-section {
     padding: 2rem 0;
 }
@@ -230,7 +219,6 @@ nav a.active {
     font-weight: 600;
 }
 
-/* WEATHER INFORMATION */
 .weather-section {
     padding: 2rem 0;
 }
@@ -306,7 +294,6 @@ nav a.active {
     margin: 0.5rem 0;
 }
 
-/* BUSINESS SPOTLIGHTS */
 .spotlights-section {
     padding: 2rem 1rem;
     background: var(--surface-color);
@@ -501,10 +488,113 @@ footer h2 {
 footer p {
     margin: 0.4rem 0;
 }
-
-/* ACCESSIBILITY */
 a:focus-visible,
 button:focus-visible {
     outline: 3px solid var(--secondary-color);
     outline-offset: 3px;
+}
+/* DISCOVER PAGE */
+.discover-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "card1"
+        "card2"
+        "card3"
+        "card4"
+        "card5"
+        "card6"
+        "card7"
+        "card8";
+    gap: 1.5rem;
+    padding: 1rem;
+}
+
+.card1 {
+    grid-area: card1;
+}
+
+.card2 {
+    grid-area: card2;
+}
+
+.card3 {
+    grid-area: card3;
+}
+
+.card4 {
+    grid-area: card4;
+}
+
+.card5 {
+    grid-area: card5;
+}
+
+.card6 {
+    grid-area: card6;
+}
+
+.card7 {
+    grid-area: card7;
+}
+
+.card8 {
+    grid-area: card8;
+}
+.place-card {
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    overflow: hidden;
+    padding: 1rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Place name */
+.place-card h2 {
+    color: var(--primary-color);
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    font-size: 1.4rem;
+}
+
+/* Image container */
+.place-card figure {
+    margin: 0;
+}
+
+/* Place image */
+.place-card img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* Location */
+.place-card address {
+    margin: 0.75rem 0;
+    font-style: normal;
+    font-weight: 600;
+}
+
+/* Description */
+.place-card p {
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+/* Learn More button */
+.place-card button {
+    padding: 0.65rem 1rem;
+    cursor: pointer;
+    border: 1px solid var(--primary-color);
+    border-radius: 5px;
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.place-card button:hover {
+    background-color: var(--primary-dark);
 }

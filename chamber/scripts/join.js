@@ -7,7 +7,6 @@ if (timestampField) {
 }
 // SELECT ALL MEMBERSHIP LINKS
 const modalLinks = document.querySelectorAll(".modal-link");
-// OPEN MEMBERSHIP DIALOGS
 modalLinks.forEach((link) => {
     link.addEventListener("click", (event) => {
         event.preventDefault();
@@ -20,10 +19,7 @@ modalLinks.forEach((link) => {
         }
     });
 });
-// SELECT ALL DIALOG CLOSE BUTTONS
 const closeButtons = document.querySelectorAll(".close-modal");
-
-// CLOSE THE CORRESPONDING DIALOG
 closeButtons.forEach((button) => {
     button.addEventListener("click", () => {
         const dialog = button.closest("dialog");
