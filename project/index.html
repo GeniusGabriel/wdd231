@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PKAB GAS CO. LTD | Home</title>
+
+    <meta name="description"
+        content="Discover PKAB GAS CO. LTD domestic and automotive LPG services, branch locations and gas cost estimation.">
+
+    <meta name="author" content="Gabriel Awushie-Tetteh">
+
+    <meta property="og:title" content="PKAB GAS CO. LTD">
+    <meta property="og:description" content="Reliable domestic and automotive LPG services.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="images/favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main.css">
+
+    <script type="module" src="scripts/main.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+
+            <a href="index.html" class="brand">
+                <img src="images/pkabgas-logo.jpg" alt="PKAB GAS CO. LTD logo" width="80" height="80">
+
+                <div>
+                    <h1>PKAB GAS CO. LTD</h1>
+                    <p>Reliable Energy Solutions</p>
+                </div>
+            </a>
+
+            <button id="menu-button" class="menu-button" aria-label="Open navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="main-navigation">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="services.html">Services & Branches</a></li>
+                    <li><a href="support.html">Customer Support</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="hero-label">WELCOME TO PKAB GAS</p>
+
+                <h2>Reliable Energy for Every Need</h2>
+
+                <p>
+                    Providing domestic and automotive LPG solutions
+                    with a commitment to safety, reliability and
+                    customer satisfaction.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="services.html" class="btn btn-primary">
+                        Explore Our Services
+                    </a>
+
+                    <a href="services.html#calculator" class="btn btn-secondary">
+                        Estimate Gas Cost
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img src="images/pkab-forecourt.webp" alt="PKAB GAS CO. LTD station" width="600" height="400">
+            </div>
+
+        </section>
+
+
+        <!-- ESTIMATOR PREVIEW -->
+        <section class="estimator-preview">
+
+            <div>
+                <p class="section-label">PLAN YOUR REFILL</p>
+
+                <h2>Know Your Gas Cost Before You Refill</h2>
+
+                <p>
+                    Select a station, choose your LPG service
+                    and estimate the amount you will pay.
+                </p>
+
+                <a href="services.html#calculator" class="btn btn-primary">
+                    Calculate Your Gas Cost
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- SERVICES -->
+        <section class="services-section">
+
+            <div class="section-heading">
+                <p class="section-label">WHAT WE OFFER</p>
+                <h2>Our Services</h2>
+                <p>
+                    Explore our LPG solutions designed to serve
+                    households, motorists and businesses.
+                </p>
+            </div>
+
+            <div class="services-grid">
+
+                <article class="service-card">
+
+                    <img src="images/domstic.webp" alt="Domestic LPG service" width="400" height="250"
+                        loading="lazy">
+
+                    <div class="service-content">
+                        <h3>Domestic LPG</h3>
+
+                        <p>
+                            LPG solutions for household cooking
+                            and everyday energy needs.
+                        </p>
+
+                        <a href="services.html#domestic">
+                            Learn More
+                        </a>
+                    </div>
+
+                </article>
+
+
+                <article class="service-card">
+
+                    <img src="images/auto.lpg.jpg" alt="Automotive LPG service" width="400" height="250"
+                        loading="lazy">
+
+                    <div class="service-content">
+                        <h3>Automotive LPG</h3>
+
+                        <p>
+                            Automotive LPG refilling services
+                            for compatible vehicles.
+                        </p>
+
+                        <a href="services.html#automotive">
+                            Learn More
+                        </a>
+                    </div>
+
+                </article>
+
+
+                <article class="service-card">
+
+                    <img src="images/bulk.webp" alt="Commercial LPG supply" width="400" height="250"
+                        loading="lazy">
+
+                    <div class="service-content">
+                        <h3>Commercial LPG</h3>
+
+                        <p>
+                            LPG supply solutions for commercial
+                            and business customers.
+                        </p>
+
+                        <a href="services.html#commercial">
+                            Learn More
+                        </a>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- BRANCHES -->
+        <section class="branches-section">
+
+            <div class="section-heading">
+                <p class="section-label">FIND US</p>
+                <h2>Our Operational Stations</h2>
+
+                <p>
+                    Find information about our operational stations
+                    and the services available at each location.
+                </p>
+            </div>
+
+            <div id="branch-container" class="branch-grid">
+
+                <p>Loading station information...</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SAFETY -->
+        <section class="safety-section">
+
+            <div class="safety-image">
+                <img src="images/safety.webp" alt="LPG safety and cylinder inspection" width="500"
+                    height="350" loading="lazy">
+            </div>
+
+            <div class="safety-content">
+
+                <p class="section-label">YOUR SAFETY MATTERS</p>
+
+                <h2>Safety Comes First</h2>
+
+                <p>
+                    Responsible LPG handling and proper equipment
+                    inspection are important for safe LPG usage.
+                </p>
+
+                <a href="support.html#safety" class="btn btn-primary">
+                    Explore Safety Information
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h2>PKAB GAS CO. LTD</h2>
+
+                <p>
+                    Reliable domestic and automotive LPG solutions.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services & Branches</a></li>
+                    <li><a href="support.html">Customer Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>0595163349 / 0509953102 </p>
+                <p>
+                    <a href="mailto:info@pkabgas.com" target="_blank" rel="noopener noreferrer">
+                        pkabgasinfo@gmail.com
+                    </a>
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                &copy; <span id="current-year"></span>
+                PKAB GAS CO. LTD.
+            </p>
+
+            <a href="attributions.html">Attributions</a>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

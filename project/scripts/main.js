@@ -1,0 +1,111 @@
+/* =========================================
+   PKAB GAS CO. LTD
+   MAIN JAVASCRIPT
+========================================= */
+
+/* 1. MOBILE NAVIGATION */
+
+const menuButton = document.querySelector("#menu-button");
+const navigation = document.querySelector("header nav");
+
+if (menuButton && navigation) {
+    menuButton.addEventListener("click", () => {
+        const isOpen = navigation.classList.toggle("open");
+
+        menuButton.setAttribute("aria-expanded", isOpen);
+        menuButton.textContent = isOpen ? "✕" : "☰";
+    });
+}
+
+/* 2. BRANCH DATA */
+
+const branchContainer = document.querySelector("#branch-container");
+
+/* Format prices in Ghana cedis */
+const formatPrice = (price) => {
+    if (typeof price !== "number") {
+        return "Contact branch";
+    }
+
+    return new Intl.NumberFormat("en-GH", {
+        style: "currency",
+        currency: "GHS"
+    }).format(price);
+};
+
+/* 3. DISPLAY BRANCHES */
+
+function displayBranches(branches) {
+    if (!branchContainer) return;
+
+    branchContainer.innerHTML = "";
+
+    if (!branches.length) {
+        branchContainer.textContent = "Branch information is currently unavailable.";
+        return;
+    }
+
+    branches.forEach((branch) => {
+        const card = document.createElement("article");
+        card.classList.add("branch-card");
+
+        const name = document.createElement("h3");
+        name.textContent = branch.name;
+
+        const location = document.createElement("p");
+        location.textContent = `Location: ${branch.location}`;
+
+        const contact = document.createElement("p");
+        contact.textContent = `Contact: ${branch.contact}`;
+
+        const domesticPrice = document.createElement("p");
+        domesticPrice.textContent =
+            `Domestic LPG: ${formatPrice(branch.domesticPricePerKg)} per kg`;
+
+        const autoPrice = document.createElement("p");
+        autoPrice.textContent =
+            `Automotive LPG: ${formatPrice(branch.autoPricePerLitre)} per litre`;
+
+        card.append(
+            name,
+            location,
+            contact,
+            domesticPrice,
+            autoPrice
+        );
+
+        branchContainer.appendChild(card);
+    });
+}
+
+/* 4. FETCH BRANCH DATA */
+
+async function getBranches() {
+    if (!branchContainer) return;
+
+    try {
+        const response = await fetch("data/branches.json");
+
+        if (!response.ok) {
+            throw new Error(`HTTP error: ${response.status}`);
+        }
+
+        const branches = await response.json();
+
+        if (!Array.isArray(branches)) {
+            throw new Error("Branch data must be an array.");
+        }
+
+        displayBranches(branches);
+
+    } catch (error) {
+        console.error("Unable to load branch information:", error);
+
+        branchContainer.textContent =
+            "We are unable to load branch information at the moment. Please try again later.";
+    }
+}
+
+/* 5. INITIALIZE HOMEPAGE */
+
+getBranches();

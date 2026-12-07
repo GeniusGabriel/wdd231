@@ -1,0 +1,107 @@
+[
+    {
+        "id": 1,
+        "title": "Keep LPG Cylinders Upright",
+        "category": "Cylinder Storage",
+        "description": "Always keep LPG cylinders in an upright position on a stable, level surface.",
+        "recommendation": "Secure cylinders properly and never store them horizontally."
+    },
+    {
+        "id": 2,
+        "title": "Ensure Proper Ventilation",
+        "category": "Installation",
+        "description": "LPG appliances and cylinders should be used in well-ventilated areas.",
+        "recommendation": "Keep ventilation openings clear and avoid using LPG equipment in enclosed spaces without suitable ventilation."
+    },
+    {
+        "id": 3,
+        "title": "Keep Away from Flames",
+        "category": "Fire Prevention",
+        "description": "LPG is highly flammable and should be kept away from naked flames and ignition sources.",
+        "recommendation": "Never smoke or use open flames near LPG cylinders or filling areas."
+    },
+    {
+        "id": 4,
+        "title": "Check for Gas Leaks",
+        "category": "Leak Prevention",
+        "description": "Regularly inspect connections, hoses, and regulators for signs of damage or leakage.",
+        "recommendation": "Use approved leak-detection methods or contact a qualified LPG technician. Never use a naked flame to check for leaks."
+    },
+    {
+        "id": 5,
+        "title": "Use Approved Regulators",
+        "category": "Equipment Safety",
+        "description": "Only use regulators and accessories designed for the LPG appliance and cylinder.",
+        "recommendation": "Have damaged or unsuitable regulators replaced by qualified personnel."
+    },
+    {
+        "id": 6,
+        "title": "Inspect Gas Hoses",
+        "category": "Equipment Safety",
+        "description": "Damaged, cracked, loose, or expired hoses can allow LPG to escape.",
+        "recommendation": "Inspect hoses regularly and replace damaged ones with approved LPG hoses."
+    },
+    {
+        "id": 7,
+        "title": "Close the Cylinder Valve",
+        "category": "Daily Safety",
+        "description": "The cylinder valve should be closed when the appliance is not in use.",
+        "recommendation": "Turn off the cylinder valve after cooking or whenever the LPG appliance is not being used."
+    },
+    {
+        "id": 8,
+        "title": "Keep Cylinders Away from Heat",
+        "category": "Fire Prevention",
+        "description": "Excessive heat can increase pressure inside an LPG cylinder.",
+        "recommendation": "Keep cylinders away from direct sunlight, stoves, heaters, and other heat sources."
+    },
+    {
+        "id": 9,
+        "title": "Transport Cylinders Safely",
+        "category": "Transportation",
+        "description": "LPG cylinders must be handled carefully during transportation to prevent damage.",
+        "recommendation": "Keep cylinders upright, secure them against movement, and follow applicable transport safety requirements."
+    },
+    {
+        "id": 10,
+        "title": "Keep Children Away",
+        "category": "Household Safety",
+        "description": "Children should not play with LPG cylinders, valves, regulators, or cooking appliances.",
+        "recommendation": "Keep LPG equipment out of children's reach and supervise children around cooking areas."
+    },
+    {
+        "id": 11,
+        "title": "Use Qualified Technicians",
+        "category": "Installation",
+        "description": "Incorrect installation or repairs can create serious LPG hazards.",
+        "recommendation": "Use qualified LPG technicians for installation, inspection, and repairs."
+    },
+    {
+        "id": 12,
+        "title": "Do Not Overfill Cylinders",
+        "category": "Filling Safety",
+        "description": "LPG cylinders must only be filled according to their approved capacity and applicable safety standards.",
+        "recommendation": "Have cylinders filled only at authorized facilities by trained personnel."
+    },
+    {
+        "id": 13,
+        "title": "Recognize Warning Signs",
+        "category": "Leak Prevention",
+        "description": "A rotten-egg-like smell, hissing sound, or unusual frost around connections may indicate an LPG leak.",
+        "recommendation": "Treat suspected leaks seriously and move away from the affected area."
+    },
+    {
+        "id": 14,
+        "title": "Know What to Do During a Leak",
+        "category": "Emergency Response",
+        "description": "An LPG leak can create a fire or explosion hazard.",
+        "recommendation": "Do not operate electrical switches or use flames. Evacuate the area, and from a safe location contact emergency services or qualified LPG personnel. Close the valve only if it is safe to do so."
+    },
+    {
+        "id": 15,
+        "title": "Maintain Regular Inspections",
+        "category": "Maintenance",
+        "description": "Regular inspection helps identify damaged cylinders, faulty connections, and unsafe equipment.",
+        "recommendation": "Arrange periodic inspections by qualified LPG personnel and follow manufacturer and regulatory requirements."
+    }
+]

@@ -1,0 +1,46 @@
+[
+    {
+        "name": "Opeikuma Branch",
+        "location": "Kasoa, Opeikuma, Central Region, Ghana",
+        "contact": "024 000 4567",
+        "domesticPricePerKg": 10.5,
+        "autoPricePerLitre": 10.5
+    },
+    {
+        "name": "Nkaseim Branch",
+        "location": "Nkaseim, Ahafo Region, Ghana",
+        "contact": "024 888 4567",
+        "domesticPricePerKg": 10.5,
+        "autoPricePerLitre": 10.5
+    },
+    {
+        "name": "Bawjiase Branch",
+        "location": "Awutu Bawjiase, Central Region, Ghana",
+        "contact": "024 222 4567",
+        "domesticPricePerKg": 11.5,
+        "autoPricePerLitre": 11.9
+    },
+    {
+        "name": "Akweley Branch",
+        "location": "Kasoa-Akweley, Central Region, Ghana",
+        "contact": "024 000 4567",
+        "domesticPricePerKg": 10.5,
+        "autoPricePerLitre": 10.5
+    },
+    {
+        "name": "Afransi Branch",
+        "location": "Gomoa-Afransi, Central Region, Ghana",
+        "contact": "024 000 4567",
+        "domesticPricePerKg": 10.5,
+        "autoPricePerLitre": 10.5   
+    },
+    {
+        "name": "jei-river Branch",
+        "location": "Ofaakor-Jei River, Central Region, Ghana",
+        "contact": "024 000 4567",
+        "domesticPricePerKg": 10.5,
+        "autoPricePerLitre": 10.5
+    }
+   
+     
+]
