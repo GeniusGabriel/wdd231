@@ -5,19 +5,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>PKAB GAS CO. LTD | Home</title>
+    <title>Services &amp; Branches | PKAB GAS CO. LTD</title>
 
     <meta name="description"
-        content="Discover PKAB GAS CO. LTD domestic and automotive LPG services, branch locations and gas cost estimation.">
+        content="Explore PKAB GAS CO. LTD domestic, automotive and commercial LPG services, branch locations, prices and gas cost estimation.">
 
     <meta name="author" content="Gabriel Awushie-Tetteh">
 
-    <meta property="og:title" content="PKAB GAS CO. LTD">
-    <meta property="og:description" content="Reliable domestic and automotive LPG services.">
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="PKAB GAS CO. LTD | LPG Services and Branches">
+    <meta property="og:description"
+        content="Explore domestic, automotive and commercial LPG services, find PKAB GAS branches and estimate your gas refill costs.">
     <meta property="og:type" content="website">
+    <meta property="og:image"
+        content="https://GeniusGabriel.github.io/wdd231/project/images/pkab-forecourt.webp">
+    <meta property="og:url" content="https://GeniusGabriel.github.io/wdd231/project/services.html">
 
     <link rel="icon" href="images/favicon.png">
 
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
@@ -25,8 +31,12 @@
         href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
+    <!-- CSS -->
     <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/large.css">
 
+    <!-- JavaScript -->
+    <script type="module" src="scripts/main.js"></script>
     <script type="module" src="scripts/services.js"></script>
 </head>
 
@@ -37,10 +47,10 @@
         <div class="header-container">
 
             <a href="index.html" class="brand">
-                <img src="images/pkabgas-logo.jpg" alt="PKAB GAS CO. LTD logo" width="80" height="80">
+                <img src="images/pkabgas-logo.jpg" alt="" width="80" height="80">
 
                 <div>
-                    <h1>PKAB GAS CO. LTD</h1>
+                    <p class="brand-title">PKAB GAS CO. LTD</p>
                     <p>Reliable Energy Solutions</p>
                 </div>
             </a>
@@ -52,7 +62,7 @@
             <nav id="main-navigation">
                 <ul>
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="services.html" class="active">Services & Branches</a></li>
+                    <li><a href="services.html" class="active" aria-current="page">Services &amp; Branches</a></li>
                     <li><a href="support.html">Customer Support</a></li>
                 </ul>
             </nav>
@@ -60,144 +70,153 @@
         </div>
     </header>
 
-
+    <!-- MAIN CONTENT -->
     <main>
-        <main>
-            <!-- PAGE INTRODUCTION -->
-            <section class="page-hero">
-                <div class="page-hero-content">
-                    <p class="section-label">OUR SERVICES</p>
-                    <h2>Reliable LPG Solutions for Every Need</h2>
-                    <p>
-                        PKAB GAS CO. LTD. provides dependable domestic, automotive,
-                        and commercial LPG solutions to meet the energy needs of
-                        homes, motorists, and businesses.
-                    </p>
-                </div>
-            </section>
-        
-            <!-- DOMESTIC LPG -->
-            <section class="service-detail" id="domestic">
-                <div class="service-detail-content">
-                    <p class="section-label">FOR YOUR HOME</p>
-                    <h2>Domestic LPG</h2>
-                    <p>
-                        We provide domestic LPG solutions to support everyday cooking
-                        and household energy needs. Customers can visit our branches
-                        for LPG refills and related services.
-                    </p>
-                </div>
-            </section>
-        
-            <!-- AUTOMOTIVE LPG -->
-            <section class="service-detail" id="automotive">
-                <div class="service-detail-content">
-                    <p class="section-label">FOR MOTORISTS</p>
-                    <h2>Automotive LPG</h2>
-                    <p>
-                        Our automotive LPG service supports motorists who use LPG
-                        as an alternative vehicle fuel. Visit a PKAB GAS branch
-                        for available automotive LPG services.
-                    </p>
-                </div>
-            </section>
-        
-            <!-- COMMERCIAL LPG -->
-            <section class="service-detail" id="commercial">
-                <div class="service-detail-content">
-                    <p class="section-label">FOR BUSINESSES</p>
-                    <h2>Commercial LPG Supply</h2>
-                    <p>
-                        We provide LPG solutions for commercial and bulk energy
-                        needs. Contact our team for information about available
-                        supply arrangements.
-                    </p>
-                </div>
-            </section>
-        
-            <!-- LPG PRICE ESTIMATOR -->
-            <section class="estimator-section" id="estimator">
-                <div class="section-heading">
-                    <p class="section-label">PLAN YOUR REFILL</p>
-                    <h2>LPG Price Estimator</h2>
-                    <p>
-                        Estimate your LPG refill cost using the price and service
-                        information for your preferred branch.
-                    </p>
-                </div>
-    
-                <div id="estimator-container">
-                
-                    <form id="calculator-form">
-                
-                        <!-- BRANCH SELECTION -->
-                        <div class="form-group">
-                            <label for="branch-select">Select Branch</label>
-                            <select id="branch-select" name="branch" required>
-                                <option value="">Choose a branch</option>
-                            </select>
-                        </div>
-                
-                        <!-- LPG TYPE -->
-                        <div class="form-group">
-                            <label for="lpg-type">Select LPG Service</label>
-                            <select id="lpg-type" name="lpg-type" required>
-                                <option value="">Choose LPG type</option>
-                                <option value="domestic">Domestic LPG</option>
-                                <option value="automotive">Automotive LPG</option>
-                            </select>
-                        </div>
-                
-                        <!-- QUANTITY -->
-                        <div class="form-group">
-                            <label for="quantity" id="quantity-label">
-                                Enter Quantity
-                            </label>
-                
-                            <input type="number" id="quantity" name="quantity" min="0.01" step="0.01" placeholder="Enter quantity"
-                                required>
-                        </div>
-                
-                        <!-- CALCULATE BUTTON -->
-                        <button type="submit" class="btn">
-                            Calculate Cost
-                        </button>
-                
-                        <!-- RESULT -->
-                        <div id="calculation-result" aria-live="polite">
-                            <p>Your estimated refill cost will appear here.</p>
-                        </div>
-                
-                    </form>
-                
-                </div>
-                </div>
-            </section>
-        
-            <!-- BRANCH INFORMATION -->
-            <section class="branches-section" id="branches">
-                <div class="section-heading">
-                    <p class="section-label">FIND US</p>
-                    <h2>Our Branches</h2>
-                    <p>
-                        Explore our branches and check the available LPG prices
-                        for each location.
-                    </p>
-                </div>
-        
-                <div id="branch-container" class="branch-grid">
-                    <p>Loading branch information...</p>
-                </div>
-            </section>
-        </main>
 
-        
+        <!-- PAGE INTRODUCTION -->
+        <section class="page-hero">
+            <div class="page-hero-content">
+                <p class="section-label">OUR SERVICES</p>
 
+                <h1>Reliable LPG Solutions for Every Need</h1>
 
+                <p>
+                    PKAB GAS CO. LTD. provides dependable domestic, automotive,
+                    and commercial LPG solutions to meet the energy needs of
+                    homes, motorists, and businesses.
+                </p>
+            </div>
+        </section>
 
-        
+        <!-- DOMESTIC LPG -->
+        <section class="service-detail" id="domestic">
+            <div class="service-detail-content">
+                <p class="section-label">FOR YOUR HOME</p>
+
+                <h2>Domestic LPG</h2>
+
+                <p>
+                    We provide domestic LPG solutions to support everyday cooking
+                    and household energy needs. Customers can visit our branches
+                    for LPG refills and related services.
+                </p>
+            </div>
+        </section>
+
+        <!-- AUTOMOTIVE LPG -->
+        <section class="service-detail" id="automotive">
+            <div class="service-detail-content">
+                <p class="section-label">FOR MOTORISTS</p>
+
+                <h2>Automotive LPG</h2>
+
+                <p>
+                    Our automotive LPG service supports motorists who use LPG
+                    as an alternative vehicle fuel. Visit a PKAB GAS branch
+                    for available automotive LPG services.
+                </p>
+            </div>
+        </section>
+
+        <!-- COMMERCIAL LPG -->
+        <section class="service-detail" id="commercial">
+            <div class="service-detail-content">
+                <p class="section-label">FOR BUSINESSES</p>
+
+                <h2>Commercial LPG Supply</h2>
+
+                <p>
+                    We provide LPG solutions for commercial and bulk energy
+                    needs. Contact our team for information about available
+                    supply arrangements.
+                </p>
+            </div>
+        </section>
+
+        <!-- LPG PRICE ESTIMATOR -->
+        <section class="estimator-section" id="estimator">
+
+            <div class="section-heading">
+                <p class="section-label">PLAN YOUR REFILL</p>
+
+                <h2>LPG Price Estimator</h2>
+
+                <p>
+                    Estimate your LPG refill cost using the price and service
+                    information for your preferred branch.
+                </p>
+            </div>
+
+            <div id="estimator-container">
+
+                <form id="calculator-form">
+
+                    <!-- BRANCH SELECTION -->
+                    <div class="form-group">
+                        <label for="branch-select">Select Branch</label>
+
+                        <select id="branch-select" name="branch" required>
+                            <option value="">Choose a branch</option>
+                        </select>
+                    </div>
+
+                    <!-- LPG TYPE -->
+                    <div class="form-group">
+                        <label for="lpg-type">Select LPG Service</label>
+
+                        <select id="lpg-type" name="lpg-type" required>
+                            <option value="">Choose LPG type</option>
+                            <option value="domestic">Domestic LPG</option>
+                            <option value="automotive">Automotive LPG</option>
+                        </select>
+                    </div>
+
+                    <!-- QUANTITY -->
+                    <div class="form-group">
+                        <label for="quantity" id="quantity-label">
+                            Enter Quantity
+                        </label>
+
+                        <input type="number" id="quantity" name="quantity" min="0.01" step="0.01"
+                            placeholder="Enter quantity" required>
+                    </div>
+
+                    <!-- CALCULATE BUTTON -->
+                    <button type="submit" class="calculate-button">
+                        Calculate Cost
+                    </button>
+
+                    <!-- RESULT -->
+                    <div id="calculation-result" aria-live="polite">
+                        <p>Your estimated refill cost will appear here.</p>
+                    </div>
+
+                </form>
+
+            </div>
+        </section>
+
+        <!-- BRANCH INFORMATION -->
+        <section class="branches-section" id="branches">
+
+            <div class="section-heading">
+                <p class="section-label">FIND US</p>
+
+                <h2>Our Branches</h2>
+
+                <p>
+                    Explore our branches and check the available LPG prices
+                    for each location.
+                </p>
+            </div>
+
+            <div id="branch-container" class="branch-grid">
+                <p>Loading branch information...</p>
+            </div>
+
+        </section>
+
     </main>
-
 
     <!-- FOOTER -->
     <footer>
@@ -217,18 +236,21 @@
 
                 <ul>
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="services.html">Services & Branches</a></li>
+                    <li><a href="services.html">Services &amp; Branches</a></li>
                     <li><a href="support.html">Customer Support</a></li>
                 </ul>
             </div>
 
             <div class="footer-contact">
                 <h3>Contact Us</h3>
-                <p>0595163349 / 0509953102 </p>
+
+                <p>0595163349 / 0509953102</p>
+
                 <p>
-                    <a href="mailto:info@pkabgas.com" target="_blank" rel="noopener noreferrer">
+                    <a href="mailto:pkabgasinfo@gmail.com">
                         pkabgasinfo@gmail.com
                     </a>
+                </p>
             </div>
 
         </div>

@@ -1,3 +1,4 @@
+
 /* =========================================
    PKAB GAS CO. LTD
    MAIN JAVASCRIPT
@@ -9,29 +10,39 @@ const menuButton = document.querySelector("#menu-button");
 const navigation = document.querySelector("header nav");
 
 if (menuButton && navigation) {
+    menuButton.setAttribute("aria-expanded", "false");
+
     menuButton.addEventListener("click", () => {
         const isOpen = navigation.classList.toggle("open");
 
-        menuButton.setAttribute("aria-expanded", isOpen);
+        menuButton.setAttribute("aria-expanded", String(isOpen));
         menuButton.textContent = isOpen ? "✕" : "☰";
     });
 }
+
 
 /* 2. BRANCH DATA */
 
 const branchContainer = document.querySelector("#branch-container");
 
 /* Format prices in Ghana cedis */
-const formatPrice = (price) => {
-    if (typeof price !== "number") {
+
+function formatPrice(price) {
+    if (
+        price === null ||
+        price === undefined ||
+        price === "" ||
+        !Number.isFinite(Number(price))
+    ) {
         return "Contact branch";
     }
 
     return new Intl.NumberFormat("en-GH", {
         style: "currency",
         currency: "GHS"
-    }).format(price);
-};
+    }).format(Number(price));
+}
+
 
 /* 3. DISPLAY BRANCHES */
 
@@ -41,7 +52,8 @@ function displayBranches(branches) {
     branchContainer.innerHTML = "";
 
     if (!branches.length) {
-        branchContainer.textContent = "Branch information is currently unavailable.";
+        branchContainer.textContent =
+            "Branch information is currently unavailable.";
         return;
     }
 
@@ -50,21 +62,23 @@ function displayBranches(branches) {
         card.classList.add("branch-card");
 
         const name = document.createElement("h3");
-        name.textContent = branch.name;
+        name.textContent = branch.name || "PKAB GAS Branch";
 
         const location = document.createElement("p");
-        location.textContent = `Location: ${branch.location}`;
+        location.textContent =
+            `Location: ${ branch.location || "Contact branch" } `;
 
         const contact = document.createElement("p");
-        contact.textContent = `Contact: ${branch.contact}`;
+        contact.textContent =
+            `Contact: ${ branch.contact || "Contact the company" } `;
 
         const domesticPrice = document.createElement("p");
         domesticPrice.textContent =
-            `Domestic LPG: ${formatPrice(branch.domesticPricePerKg)} per kg`;
+            `Domestic LPG: ${ formatPrice(branch.domesticPricePerKg) } per kg`;
 
         const autoPrice = document.createElement("p");
         autoPrice.textContent =
-            `Automotive LPG: ${formatPrice(branch.autoPricePerLitre)} per litre`;
+            `Automotive LPG: ${ formatPrice(branch.autoPricePerLitre) } per litre`;
 
         card.append(
             name,
@@ -78,6 +92,7 @@ function displayBranches(branches) {
     });
 }
 
+
 /* 4. FETCH BRANCH DATA */
 
 async function getBranches() {
@@ -87,7 +102,7 @@ async function getBranches() {
         const response = await fetch("data/branches.json");
 
         if (!response.ok) {
-            throw new Error(`HTTP error: ${response.status}`);
+            throw new Error(`HTTP error: ${ response.status } `);
         }
 
         const branches = await response.json();
@@ -106,6 +121,7 @@ async function getBranches() {
     }
 }
 
-/* 5. INITIALIZE HOMEPAGE */
+
+/* 5. INITIALIZE HOMEPAGE AND BRANCH SECTIONS */
 
 getBranches();

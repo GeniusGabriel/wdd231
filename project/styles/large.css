@@ -1,0 +1,228 @@
+
+/* 1. TABLETS AND SMALLER LAPTOPS */
+
+@media (max-width: 900px) {
+
+    .services-grid,
+    .branch-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .safety-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .header-container {
+        gap: 0.8rem;
+    }
+
+    nav ul {
+        gap: 1rem;
+    }
+}
+
+/* 2. MOBILE NAVIGATION AND LAYOUTS */
+
+@media (max-width: 768px) {
+
+    .header-container {
+        flex-wrap: wrap;
+        padding: 0.8rem 0;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+    }
+
+    nav.open {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 0.5rem 0;
+    }
+
+    nav a {
+        display: block;
+        padding: 0.8rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+        border-bottom: 0;
+    }
+
+    nav a:hover,
+    nav a:focus,
+    nav a.active,
+    nav a[aria-current="page"] {
+        border-bottom: 0;
+        background-color: rgba(255, 255, 255, 0.08);
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 4rem 5%;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-content h1,
+    .hero-content h2 {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 2.2rem;
+    }
+
+    .hero-content>p:not(.hero-label) {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .safety-section {
+        grid-template-columns: 1fr;
+    }
+
+    .services-grid,
+    .branch-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+
+    .page-hero {
+        min-height: 260px;
+        padding: 3.5rem 1.2rem;
+    }
+
+    .service-detail,
+    .estimator-section,
+    .support-safety-section,
+    .faq-section,
+    .feedback-section {
+        padding: 3rem 1.2rem;
+    }
+
+    .service-detail h2 {
+        font-size: 1.8rem;
+    }
+
+    #estimator-container {
+        padding: 1.2rem;
+    }
+
+    .feedback-section form {
+        padding: 1.5rem;
+    }
+
+    .attributions-section {
+        padding: 3rem 1.2rem;
+    }
+}
+
+/* 3. SMALL PHONES */
+
+@media (max-width: 600px) {
+
+    .safety-grid,
+    .attribution-list {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card img {
+        height: 230px;
+    }
+
+    .attribution-item {
+        padding: 1.2rem;
+    }
+
+    .attribution-note {
+        padding: 1.5rem;
+    }
+
+    .thankyou-card,
+    .thankyou-content {
+        padding: 2rem 1.2rem;
+    }
+}
+
+/* 4. VERY SMALL PHONES */
+
+@media (max-width: 480px) {
+
+    .brand img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .brand-title,
+    .brand h1 {
+        font-size: 1.05rem;
+    }
+
+    .brand p:not(.brand-title) {
+        font-size: 0.7rem;
+    }
+
+    .hero {
+        min-height: 430px;
+    }
+
+    .hero-content h1,
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+
+    .dialog-content {
+        padding: 2rem 1.3rem;
+    }
+
+    .thankyou-section {
+        padding: 3rem 1rem;
+    }
+}
+
+/* 5. REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}

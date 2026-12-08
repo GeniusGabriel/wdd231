@@ -1,41 +1,50 @@
-// ========================================
-// PKAB GAS CO. LTD.
-// THANK YOU PAGE JAVASCRIPT
-// ========================================
+// 1. HTML ELEMENTS
 
-// HTML ELEMENTS
 const thankyouMessage = document.querySelector("#thankyou-message");
 const currentYear = document.querySelector("#current-year");
 
-// ========================================
-// 1. GET CUSTOMER INFORMATION FROM URL
-// ========================================
+
+// 2. GET CUSTOMER INFORMATION FROM URL
 
 const urlParams = new URLSearchParams(window.location.search);
 
-const customerName = urlParams.get("name");
-const feedbackType = urlParams.get("type");
+const customerName = urlParams.get("name")?.trim();
+const feedbackType = urlParams.get("type")?.trim().toLowerCase();
 
-// ========================================
-// 2. DISPLAY PERSONALIZED MESSAGE
-// ========================================
 
-if (customerName && feedbackType) {
+// 3. DISPLAY PERSONALIZED MESSAGE
 
-    const formattedType =
-        feedbackType.charAt(0).toUpperCase() + feedbackType.slice(1);
+if (thankyouMessage) {
 
-    thankyouMessage.textContent =
-        `Thank you, ${customerName}, for submitting your ${formattedType.toLowerCase()}. We appreciate your feedback and will use it to improve our services.`;
+    const validFeedbackTypes = [
+        "complaint",
+        "commendation",
+        "suggestion"
+    ];
 
-} else {
+    if (
+        customerName &&
+        feedbackType &&
+        validFeedbackTypes.includes(feedbackType)
+    ) {
 
-    thankyouMessage.textContent =
-        "Thank you for visiting PKAB GAS CO. LTD. We appreciate your interest in our services.";
+        const formattedType =
+            feedbackType.charAt(0).toUpperCase() +
+            feedbackType.slice(1);
+
+        thankyouMessage.textContent =
+            `Thank you, ${ customerName }, for submitting your ${ feedbackType }. We appreciate your feedback and will use it to improve our services.`;
+
+    } else {
+
+        thankyouMessage.textContent =
+            "Thank you for visiting PKAB GAS CO. LTD. We appreciate your interest in our services.";
+    }
 }
 
-// ========================================
-// 3. UPDATE COPYRIGHT YEAR
-// ========================================
 
-currentYear.textContent = new Date().getFullYear();
+// 4. UPDATE COPYRIGHT YEAR
+
+if (currentYear) {
+    currentYear.textContent = new Date().getFullYear();
+}

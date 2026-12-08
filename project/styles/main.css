@@ -1,6 +1,5 @@
+/* 1. BRAND VARIABLES */
 
-
-/*  BRAND VARIABLES */
 :root {
     --primary-color: #075201;
     --primary-dark: #034000;
@@ -19,7 +18,8 @@
     --max-width: 1150px;
 }
 
-/*  RESET AND GLOBAL ELEMENTS */
+/* 2. RESET AND GLOBAL STYLES */
+
 * {
     margin: 0;
     padding: 0;
@@ -90,7 +90,8 @@ summary:focus-visible {
     outline-offset: 3px;
 }
 
-/*  HEADER AND NAVIGATION */
+/* 3. HEADER AND NAVIGATION */
+
 header {
     position: relative;
     z-index: 10;
@@ -102,6 +103,7 @@ header {
     width: min(94%, var(--max-width));
     min-height: 90px;
     margin: 0 auto;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -122,12 +124,16 @@ header {
     flex-shrink: 0;
 }
 
+.brand-title,
 .brand h1 {
     color: #FFFFFF;
+    font-family: var(--heading-font);
     font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.2;
 }
 
-.brand p {
+.brand p:not(.brand-title) {
     color: #E5EBDD;
     font-size: 0.8rem;
 }
@@ -149,7 +155,8 @@ nav a {
 
 nav a:hover,
 nav a:focus,
-nav a.active {
+nav a.active,
+nav a[aria-current="page"] {
     color: var(--secondary-color);
     border-bottom-color: var(--secondary-color);
 }
@@ -163,7 +170,8 @@ nav a.active {
     line-height: 1;
 }
 
-/*  BUTTONS */
+/* 4. BUTTONS */
+
 .btn {
     display: inline-block;
     padding: 0.8rem 1.4rem;
@@ -171,7 +179,11 @@ nav a.active {
     border-radius: 5px;
     font-weight: 700;
     text-align: center;
-    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    cursor: pointer;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
 }
 
 .btn:hover {
@@ -191,6 +203,12 @@ nav a.active {
     background-color: var(--secondary-color);
     color: var(--text-color);
 }
+
+.btn-secondary:hover {
+    background-color: #D9B900;
+}
+
+/* 5. SHARED SECTION HEADINGS */
 
 .section-heading {
     width: min(92%, 700px);
@@ -214,7 +232,8 @@ nav a.active {
     letter-spacing: 2px;
 }
 
-/*  HOMEPAGE HERO */
+/* 6. HOMEPAGE HERO */
+
 .hero {
     position: relative;
     display: flex;
@@ -267,6 +286,7 @@ nav a.active {
     letter-spacing: 2px;
 }
 
+.hero-content h1,
 .hero-content h2 {
     max-width: 700px;
     margin-bottom: 1.2rem;
@@ -286,7 +306,8 @@ nav a.active {
     gap: 1rem;
 }
 
-/*  HOMEPAGE ESTIMATOR PREVIEW */
+/* 7. HOMEPAGE ESTIMATOR PREVIEW */
+
 .estimator-preview {
     margin-top: 1.5rem;
     padding: 4rem 1rem;
@@ -314,15 +335,16 @@ nav a.active {
     color: var(--muted-color);
 }
 
-/*  HOMEPAGE SERVICES */
+/* 8. HOMEPAGE SERVICES */
+
 .services-section {
     padding: 5rem 0;
-    background-color: var(--background-color);
+    background-color: var(--primary-color);
 }
 
 .services-section .section-heading h2,
 .services-section .section-heading>p:not(.section-label) {
-    color: var(--primary-color);
+    color: #FFFFFF;
 }
 
 .services-section .section-heading .section-label {
@@ -392,7 +414,8 @@ nav a.active {
     color: var(--primary-dark);
 }
 
-/* HOMEPAGE BRANCHES */
+/* 9. HOMEPAGE BRANCHES */
+
 .branches-section {
     padding: 5rem 0;
     background-color: var(--surface-color);
@@ -432,7 +455,8 @@ nav a.active {
     line-height: 1.7;
 }
 
-/*  HOMEPAGE SAFETY FEATURE */
+/* 10. HOMEPAGE SAFETY FEATURE */
+
 .safety-section {
     width: min(92%, var(--max-width));
     margin: 0 auto;
@@ -458,11 +482,11 @@ nav a.active {
     color: var(--muted-color);
 }
 
-/* 11. SHARED INNER-PAGE HERO
-   Used by Services and Support pages. */
+/* 11. SHARED INNER-PAGE HERO */
+
 .page-hero {
     min-height: 300px;
-    margin-top: 1.5rem;
+    margin-top: 1.2rem;
     padding: 4.5rem 5%;
     display: flex;
     flex-direction: column;
@@ -486,11 +510,13 @@ nav a.active {
     letter-spacing: 3px;
 }
 
+.page-hero h1,
 .page-hero h2,
+.page-hero .section-heading h1,
 .page-hero .section-heading h2 {
+    margin-bottom: 1rem;
     color: #FFFFFF;
     font-size: clamp(2rem, 5vw, 3.2rem);
-    margin-bottom: 1rem;
 }
 
 .page-hero p:not(.section-label) {
@@ -500,7 +526,8 @@ nav a.active {
     line-height: 1.8;
 }
 
-/*  SERVICES PAGE */
+/* 12. SERVICES PAGE */
+
 .service-detail {
     padding: 4rem 5%;
     background-color: var(--background-color);
@@ -533,6 +560,7 @@ nav a.active {
 }
 
 /* LPG PRICE ESTIMATOR */
+
 .estimator-section {
     padding: 5rem 5%;
     background-color: #FFFFFF;
@@ -591,7 +619,8 @@ nav a.active {
     border-color: var(--primary-color);
 }
 
-#calculator-form .btn {
+#calculator-form .btn,
+.calculate-button {
     width: 100%;
     min-height: 48px;
     background-color: var(--primary-color);
@@ -601,7 +630,8 @@ nav a.active {
     font-weight: 700;
 }
 
-#calculator-form .btn:hover {
+#calculator-form .btn:hover,
+.calculate-button:hover {
     background-color: var(--primary-dark);
 }
 
@@ -629,7 +659,8 @@ nav a.active {
     font-weight: 600;
 }
 
-/*  CUSTOMER SUPPORT PAGE */
+/* 13. CUSTOMER SUPPORT PAGE */
+
 .support-safety-section {
     padding: 4rem 5%;
     background-color: var(--background-color);
@@ -690,6 +721,7 @@ nav a.active {
 }
 
 /* FAQ */
+
 .faq-section {
     padding: 4rem 5%;
     background-color: var(--surface-color);
@@ -721,6 +753,7 @@ nav a.active {
 }
 
 /* CUSTOMER FEEDBACK FORM */
+
 .feedback-section {
     padding: 4rem 5%;
     background-color: var(--background-color);
@@ -741,7 +774,8 @@ nav a.active {
     cursor: pointer;
 }
 
-/*  ACCESSIBLE SAFETY DIALOG */
+/* 14. ACCESSIBLE SAFETY DIALOG */
+
 #safety-dialog {
     width: min(90%, 600px);
     max-height: 85vh;
@@ -799,7 +833,8 @@ nav a.active {
     color: var(--primary-dark);
 }
 
-/*  THANK-YOU PAGE */
+/* 15. THANK-YOU PAGE */
+
 .thankyou-section {
     min-height: 420px;
     padding: 4rem 1.5rem;
@@ -810,6 +845,7 @@ nav a.active {
     text-align: center;
 }
 
+.thankyou-card,
 .thankyou-content {
     width: min(100%, 750px);
     padding: 3rem 2rem;
@@ -818,23 +854,29 @@ nav a.active {
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
 }
 
+.thankyou-card .section-label,
 .thankyou-content .section-label {
     color: var(--primary-color);
     font-weight: 700;
     letter-spacing: 3px;
 }
 
+.thankyou-card h1,
+.thankyou-card h2,
+.thankyou-content h1,
 .thankyou-content h2 {
     margin-bottom: 1rem;
     color: var(--primary-color);
     font-size: clamp(2.2rem, 5vw, 3.5rem);
 }
 
+.thankyou-card>p:not(.section-label),
 .thankyou-content>p:not(.section-label) {
     margin-bottom: 2rem;
     color: var(--muted-color);
 }
 
+.thankyou-card .btn,
 .thankyou-content .btn {
     display: inline-block;
     padding: 0.9rem 1.8rem;
@@ -844,47 +886,12 @@ nav a.active {
     font-weight: 700;
 }
 
-.thankyou-content .btn:hover,
-.thankyou-content .btn:focus {
+.thankyou-card .btn:hover,
+.thankyou-content .btn:hover {
     background-color: var(--primary-dark);
 }
 
-/*  ATTRIBUTIONS PAGE */
-.attributions-hero {
-    min-height: 300px;
-    padding: 4rem 5%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: var(--primary-color);
-    color: #FFFFFF;
-    text-align: center;
-}
-
-.attributions-hero-content {
-    max-width: 850px;
-    margin: 0 auto;
-}
-
-.attributions-hero .section-label {
-    margin-bottom: 1rem;
-    color: var(--secondary-color);
-    font-weight: 700;
-    letter-spacing: 3px;
-}
-
-.attributions-hero h2 {
-    margin-bottom: 1rem;
-    color: #FFFFFF;
-    font-size: clamp(2.5rem, 5vw, 3.8rem);
-}
-
-.attributions-hero p:not(.section-label) {
-    max-width: 700px;
-    margin: 0 auto;
-    color: #FFFFFF;
-    line-height: 1.8;
-}
+/* 16. ATTRIBUTIONS PAGE */
 
 .attributions-section {
     padding: 4rem 5%;
@@ -984,7 +991,8 @@ nav a.active {
     line-height: 1.8;
 }
 
-/*  FOOTER */
+/* 17. FOOTER */
+
 footer {
     padding: 2.5rem 0;
     background-color: var(--primary-dark);
@@ -1042,209 +1050,4 @@ footer a:hover {
     flex-wrap: wrap;
     gap: 1rem;
     border-top: 1px solid rgba(255, 255, 255, 0.25);
-}
-
-/* RESPONSIVE LAYOUTS */
-
-/* Tablets and smaller laptops */
-@media (max-width: 900px) {
-
-    .services-grid,
-    .branch-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .safety-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-/* Mobile navigation and layouts */
-@media (max-width: 768px) {
-    .header-container {
-        flex-wrap: wrap;
-        padding: 0.8rem 0;
-    }
-
-    .menu-button {
-        display: block;
-    }
-
-    nav {
-        display: none;
-        width: 100%;
-    }
-
-    nav.open {
-        display: block;
-    }
-
-    nav ul {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        padding: 0.5rem 0;
-    }
-
-    nav a {
-        display: block;
-        padding: 0.8rem;
-        border-top: 1px solid rgba(255, 255, 255, 0.2);
-        border-bottom: 0;
-    }
-
-    nav a:hover,
-    nav a:focus,
-    nav a.active {
-        border-bottom: 0;
-        background-color: rgba(255, 255, 255, 0.08);
-    }
-
-    .hero {
-        min-height: 450px;
-        padding: 4rem 5%;
-    }
-
-    .hero-content {
-        text-align: center;
-    }
-
-    .hero-content h2 {
-        margin-left: auto;
-        margin-right: auto;
-        font-size: 2.2rem;
-    }
-
-    .hero-content>p:not(.hero-label) {
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    .hero-buttons {
-        justify-content: center;
-    }
-
-    .safety-section {
-        grid-template-columns: 1fr;
-    }
-
-    .services-grid,
-    .branch-grid {
-        grid-template-columns: 1fr;
-        max-width: 500px;
-    }
-
-    .footer-container {
-        flex-direction: column;
-    }
-
-    .page-hero {
-        min-height: 260px;
-        padding: 3.5rem 1.2rem;
-    }
-
-    .service-detail,
-    .estimator-section,
-    .support-safety-section,
-    .faq-section,
-    .feedback-section {
-        padding: 3rem 1.2rem;
-    }
-
-    .service-detail h2 {
-        font-size: 1.8rem;
-    }
-
-    #estimator-container {
-        padding: 1.2rem;
-    }
-
-    .feedback-section form {
-        padding: 1.5rem;
-    }
-
-    .attributions-hero {
-        min-height: 250px;
-        padding: 3rem 1.5rem;
-    }
-}
-
-/* Small phones */
-@media (max-width: 600px) {
-
-    .safety-grid,
-    .attribution-list {
-        grid-template-columns: 1fr;
-    }
-
-    .service-card img {
-        height: 230px;
-    }
-
-    .attribution-item {
-        padding: 1.2rem;
-    }
-
-    .attribution-note {
-        padding: 1.5rem;
-    }
-
-    .thankyou-content {
-        padding: 2rem 1.2rem;
-    }
-}
-
-@media (max-width: 480px) {
-    .brand img {
-        width: 50px;
-        height: 50px;
-    }
-
-    .brand h1 {
-        font-size: 1.05rem;
-    }
-
-    .brand p {
-        font-size: 0.7rem;
-    }
-
-    .hero {
-        min-height: 430px;
-    }
-
-    .hero-content h2 {
-        font-size: 2rem;
-    }
-
-    .hero-buttons {
-        flex-direction: column;
-    }
-
-    .hero-buttons .btn {
-        width: 100%;
-    }
-
-    .footer-bottom {
-        flex-direction: column;
-    }
-
-    .dialog-content {
-        padding: 2rem 1.3rem;
-    }
-}
-
-/* REDUCED MOTION ACCESSIBILITY */
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        transition-duration: 0.01ms !important;
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-    }
 }
