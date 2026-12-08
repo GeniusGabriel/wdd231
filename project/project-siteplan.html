@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 
@@ -5,31 +6,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Services &amp; Branches | PKAB GAS CO. LTD</title>
-
     <meta name="description"
-        content="Explore PKAB GAS CO. LTD domestic, automotive, and commercial LPG services, branch locations, prices, and gas cost estimation in Ghana.">
+        content="Website planning document for PKAB GAS CO. LTD, outlining the website purpose, audience, design system, content and wireframes.">
 
     <meta name="author" content="Gabriel Awushie-Tetteh">
 
-    <!-- OPEN GRAPH METADATA -->
-    <meta property="og:title" content="PKAB GAS CO. LTD | LPG Services and Branches">
+    <title>PKAB GAS CO. LTD | Website Site Plan</title>
 
-    <meta property="og:description"
-        content="Explore domestic, automotive, and commercial LPG services, find PKAB GAS branches, check prices, and estimate your gas refill costs.">
-
-    <meta property="og:type" content="website">
-
-    <meta property="og:image" content="https://geniusgabriel.github.io/wdd231/project/images/pkab-forecourt.webp">
-
-    <meta property="og:image:alt" content="PKAB GAS CO. LTD LPG filling station">
-
-    <meta property="og:url" content="https://geniusgabriel.github.io/wdd231/project/services.html">
-
-    <!-- FAVICON -->
-    <link rel="icon" href="images/favicon.png">
-
-    <!-- GOOGLE FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
@@ -37,338 +20,464 @@
         href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="styles/main.css">
-    <link rel="stylesheet" href="styles/large.css">
+    <style>
+        :root {
+            --primary: #075201;
+            --primary-dark: #034B00;
+            --accent: #EFCC1E;
+            --light-gray: #E5E7E2;
+            --white: #FFFFFF;
+            --charcoal: #222222;
 
-    <!-- JAVASCRIPT -->
-    <script type="module" src="scripts/main.js"></script>
-    <script type="module" src="scripts/services.js"></script>
+            --body-font: "Open Sans", sans-serif;
+            --heading-font: "Lora", serif;
+            --content-width: 1000px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--light-gray);
+            color: var(--charcoal);
+            font-family: var(--body-font);
+            line-height: 1.7;
+        }
+
+        header {
+            background: var(--primary-dark);
+            color: var(--white);
+            padding: 2rem 1rem;
+            text-align: center;
+            border-bottom: 6px solid var(--accent);
+        }
+
+        .brand-logo {
+            display: block;
+            width: min(180px, 60%);
+            height: auto;
+            margin: 0 auto 1rem;
+            background: var(--white);
+            padding: .5rem;
+            border-radius: 8px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-family: var(--heading-font);
+            font-size: clamp(1.8rem, 4vw, 2.7rem);
+        }
+
+        header p {
+            margin: .5rem 0 0;
+        }
+
+        main {
+            width: min(var(--content-width), calc(100% - 2rem));
+            margin: 2rem auto;
+        }
+
+        section {
+            background: var(--white);
+            margin: 0 0 1.5rem;
+            padding: clamp(1.2rem, 3vw, 2rem);
+            border-radius: 10px;
+            border-left: 6px solid var(--primary);
+            box-shadow: 0 3px 12px rgb(0 0 0 / 8%);
+        }
+
+        h2,
+        h3 {
+            font-family: var(--heading-font);
+            color: var(--primary-dark);
+        }
+
+        h2 {
+            margin-top: 0;
+            padding-bottom: .5rem;
+            border-bottom: 2px solid var(--accent);
+        }
+
+        h3 {
+            margin-bottom: .35rem;
+        }
+
+        a {
+            color: var(--primary);
+        }
+
+        ul,
+        ol {
+            padding-left: 1.4rem;
+        }
+
+        .identity {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem;
+        }
+
+        .swatch {
+            display: flex;
+            align-items: center;
+            gap: .8rem;
+            margin: .6rem 0;
+        }
+
+        .color-box {
+            width: 58px;
+            height: 42px;
+            flex: 0 0 58px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+
+        .sample-heading {
+            font-family: var(--heading-font);
+            font-size: 1.35rem;
+        }
+
+        .sample-body {
+            font-family: var(--body-font);
+        }
+
+        .wireframes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+        }
+
+        figure {
+            margin: 0;
+        }
+
+        figure img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border: 1px solid #bbb;
+            border-radius: 6px;
+        }
+
+        figcaption {
+            margin-top: .5rem;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        footer {
+            padding: 1.3rem 1rem;
+            background: var(--primary-dark);
+            color: var(--white);
+            text-align: center;
+        }
+
+        @media (max-width: 480px) {
+            main {
+                width: min(100% - 1rem, var(--content-width));
+                margin: 1rem auto;
+            }
+
+            section {
+                padding: 1rem;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-    <!-- HEADER -->
     <header>
+        <img class="brand-logo" src="images/pkabgas-logo.jpg" alt="PKAB GAS CO. LTD company logo">
 
-        <div class="header-pkab-container">
-
-            <a href="index.html" class="brand">
-
-                <img src="images/pkabgas-logo.jpg" alt="" width="80" height="80">
-
-                <div>
-                    <p class="brand-title">PKAB GAS CO. LTD</p>
-                    <p>Reliable Energy Solutions</p>
-                </div>
-
-            </a>
-
-            <button id="menu-button" class="menu-button" aria-label="Open navigation" aria-expanded="false">
-
-                ☰
-
-            </button>
-
-            <nav id="main-navigation">
-
-                <ul>
-                    <li>
-                        <a href="index.html">Home</a>
-                    </li>
-
-                    <li>
-                        <a href="services.html" class="active" aria-current="page">
-                            Services &amp; Branches
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="support.html">Customer Support</a>
-                    </li>
-                </ul>
-
-            </nav>
-
-        </div>
-
+        <h1>PKAB GAS CO. LTD</h1>
+        <p>Website Site Plan</p>
     </header>
 
-
-    <!-- MAIN CONTENT -->
     <main>
+        <section id="site-name">
+            <h2>1. Site Name</h2>
 
-        <!-- PAGE INTRODUCTION -->
-        <section class="page-hero">
+            <h3>PKAB GAS CO. LTD</h3>
 
-            <div class="page-hero-content">
+            <p>
+                The website will use the company's official name, PKAB GAS CO. LTD.
+                Using the established company name and logo will make the website
+                easy for existing customers to recognise and will maintain
+                consistency with the company's identity.
+            </p>
 
-                <p class="section-label">OUR SERVICES</p>
-
-                <h1>Reliable LPG Solutions for Every Need</h1>
-
-                <p>
-                    PKAB GAS CO. LTD. provides dependable domestic,
-                    automotive, and commercial LPG solutions to meet
-                    the energy needs of homes, motorists, and businesses.
-                </p>
-
-            </div>
-
+            <p>
+                <strong>Proposed domain:</strong>
+                A domain based on the company name, subject to availability.
+            </p>
         </section>
 
+        <section id="site-purpose">
+            <h2>2. Site Purpose</h2>
 
-        <!-- DOMESTIC LPG -->
-        <section class="service-detail" id="domestic">
+            <p>
+                The purpose of the PKAB GAS CO. LTD website is to provide customers
+                and prospective customers with clear, accessible information about
+                the company's LPG products and services. The website will introduce
+                the company, present its services and branch information, help
+                customers estimate LPG costs using branch-specific prices, and
+                provide useful safety guidance and customer-support information.
+            </p>
 
-            <div class="service-detail-content">
-
-                <p class="section-label">FOR YOUR HOME</p>
-
-                <h2>Domestic LPG</h2>
-
-                <p>
-                    We provide domestic LPG solutions to support
-                    everyday cooking and household energy needs.
-                    Customers can visit our branches for LPG refills
-                    and related services.
-                </p>
-
-            </div>
-
+            <p>
+                The website will also provide a feedback form through which
+                visitors can submit complaints, commendations or suggestions.
+            </p>
         </section>
 
+        <section id="scenarios">
+            <h2>3. Target Audience and Visitor Scenarios</h2>
 
-        <!-- AUTOMOTIVE LPG -->
-        <section class="service-detail" id="automotive">
+            <p>
+                The intended audience includes household LPG customers, motorists,
+                commercial customers and people looking for LPG safety information.
+            </p>
 
-            <div class="service-detail-content">
+            <h3>Visitor Scenarios</h3>
 
-                <p class="section-label">FOR MOTORISTS</p>
+            <ol>
+                <li>
+                    Where is the nearest PKAB GAS CO. LTD branch, and how can I
+                    contact it?
+                </li>
 
-                <h2>Automotive LPG</h2>
+                <li>
+                    How much will it cost to refill my domestic LPG cylinder based
+                    on the price per kilogram at my preferred branch?
+                </li>
 
-                <p>
-                    Our automotive LPG service supports motorists
-                    who use LPG as an alternative vehicle fuel.
-                    Visit a PKAB GAS branch for available
-                    automotive LPG services.
-                </p>
+                <li>
+                    How much does automotive LPG cost per litre at a selected branch?
+                </li>
 
-            </div>
+                <li>
+                    What safety steps should I follow when storing or using LPG?
+                </li>
 
+                <li>
+                    How can I send a complaint, commendation or suggestion to the
+                    company?
+                </li>
+            </ol>
         </section>
 
+        <!-- 4. BRANDING -->
+        <section id="branding">
+            <h2>4. Website Branding and Design</h2>
 
-        <!-- COMMERCIAL LPG -->
-        <section class="service-detail" id="commercial">
+            <div class="identity">
 
-            <div class="service-detail-content">
+                <div>
+                    <h3>Colour Scheme</h3>
 
-                <p class="section-label">FOR BUSINESSES</p>
+                    <p>
+                        The palette is based on the company's green-and-yellow
+                        visual identity.
+                    </p>
 
-                <h2>Commercial LPG Supply</h2>
-
-                <p>
-                    We provide LPG solutions for commercial and
-                    bulk energy needs. Contact our team for
-                    information about available supply arrangements.
-                </p>
-
-            </div>
-
-        </section>
-
-
-        <!-- LPG PRICE ESTIMATOR -->
-        <section class="estimator-section" id="estimator">
-
-            <div class="section-heading">
-
-                <p class="section-label">PLAN YOUR REFILL</p>
-
-                <h2>LPG Price Estimator</h2>
-
-                <p>
-                    Estimate your LPG refill cost using the price
-                    and service information for your preferred branch.
-                </p>
-
-            </div>
-
-            <div id="estimator-pkab-container">
-
-                <form id="calculator-form">
-
-                    <!-- BRANCH SELECTION -->
-                    <div class="form-group">
-
-                        <label for="branch-select">
-                            Select Branch
-                        </label>
-
-                        <select id="branch-select" name="branch" required>
-
-                            <option value="">
-                                Choose a branch
-                            </option>
-
-                        </select>
-
+                    <div class="swatch">
+                        <span class="color-box" style="background:#075201"></span>
+                        <span><strong>Primary green:</strong> #075201</span>
                     </div>
 
-
-                    <!-- LPG TYPE -->
-                    <div class="form-group">
-
-                        <label for="lpg-type">
-                            Select LPG Service
-                        </label>
-
-                        <select id="lpg-type" name="lpg-type" required>
-
-                            <option value="">
-                                Choose LPG type
-                            </option>
-
-                            <option value="domestic">
-                                Domestic LPG
-                            </option>
-
-                            <option value="automotive">
-                                Automotive LPG
-                            </option>
-
-                        </select>
-
+                    <div class="swatch">
+                        <span class="color-box" style="background:#034B00"></span>
+                        <span><strong>Dark green:</strong> #034B00</span>
                     </div>
 
-
-                    <!-- QUANTITY -->
-                    <div class="form-group">
-
-                        <label for="quantity" id="quantity-label">
-                            Enter Quantity
-                        </label>
-
-                        <input type="number" id="quantity" name="quantity" min="0.01" step="0.01"
-                            placeholder="Enter quantity" required>
-
+                    <div class="swatch">
+                        <span class="color-box" style="background:#EFCC1E"></span>
+                        <span><strong>Yellow:</strong> #EFCC1E</span>
                     </div>
 
-
-                    <!-- CALCULATE BUTTON -->
-                    <button type="submit" class="calculate-button">
-                        Calculate Cost
-                    </button>
-
-
-                    <!-- CALCULATION RESULT -->
-                    <div id="calculation-result" role="status" aria-live="polite">
-
-                        <p>
-                            Your estimated refill cost will appear here.
-                        </p>
-
+                    <div class="swatch">
+                        <span class="color-box" style="background:#E5E7E2"></span>
+                        <span><strong>Light grey:</strong> #E5E7E2</span>
                     </div>
 
-                </form>
+                    <div class="swatch">
+                        <span class="color-box" style="background:#FFFFFF"></span>
+                        <span><strong>White:</strong> #FFFFFF</span>
+                    </div>
+
+                    <div class="swatch">
+                        <span class="color-box" style="background:#222222"></span>
+                        <span><strong>Charcoal:</strong> #222222</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Typography</h3>
+
+                    <p class="sample-heading">
+                        Lora — Heading Example
+                    </p>
+
+                    <p>
+                        Lora will be used for major headings to give the pages a
+                        clear, distinctive heading style.
+                    </p>
+
+                    <p class="sample-body">
+                        Open Sans — Body Text Example
+                    </p>
+
+                    <p>
+                        Open Sans will be used for paragraphs, navigation, forms
+                        and other interface text because it is clear and readable
+                        on different screen sizes.
+                    </p>
+                </div>
 
             </div>
+        </section>
+        <section id="website-structure">
+            <h2>5. Website Structure and Content</h2>
 
+            <h3>Home — index.html</h3>
+
+            <p>
+                Introduces PKAB GAS CO. LTD, communicates the company's energy
+                solutions and directs visitors to services, branches and support
+                information.
+            </p>
+
+            <h3>Services &amp; Branches — services.html</h3>
+
+            <p>
+                Explains domestic, automotive and commercial LPG services;
+                presents branch information; and provides an LPG cost estimator.
+                Domestic LPG is calculated by kilogram, while automotive LPG is
+                calculated by litre. The estimator uses the price associated
+                with the selected branch.
+            </p>
+
+            <h3>Customer Support — support.html</h3>
+
+            <p>
+                Provides LPG safety guidelines, frequently asked questions and
+                a feedback form for complaints, commendations and suggestions.
+            </p>
+
+            <h3>Supporting Pages</h3>
+
+            <ul>
+                <li>
+                    <strong>thankyou.html:</strong>
+                    Confirms that a visitor has completed the feedback form.
+                </li>
+
+                <li>
+                    <strong>attributions.html:</strong>
+                    Acknowledges images, fonts and other resources used in the
+                    project.
+                </li>
+            </ul>
         </section>
 
+        <section id="functionality">
+            <h2>6. Planned Features and Functionality</h2>
 
-        <!-- BRANCH INFORMATION -->
-        <section class="branches-section" id="branches">
+            <ul>
+                <li>
+                    <strong>Responsive navigation:</strong>
+                    A navigation menu that adapts to mobile and larger screens.
+                </li>
 
-            <div class="section-heading">
+                <li>
+                    <strong>Branch information:</strong>
+                    Branch data will be retrieved asynchronously from a JSON
+                    file and displayed as page content.
+                </li>
 
-                <p class="section-label">FIND US</p>
+                <li>
+                    <strong>LPG cost estimator:</strong>
+                    Visitors will select a branch, LPG type and quantity to
+                    calculate an estimated cost using the relevant branch price
+                    and unit.
+                </li>
 
-                <h2>Our Branches</h2>
+                <li>
+                    <strong>Safety information:</strong>
+                    Safety guidelines will be loaded from JSON and displayed
+                    dynamically.
+                </li>
 
-                <p>
-                    Explore our branches and check the available
-                    LPG prices for each location.
-                </p>
+                <li>
+                    <strong>Safety details dialog:</strong>
+                    Visitors can open a dialog to read additional safety advice.
+                </li>
+
+                <li>
+                    <strong>Customer feedback:</strong>
+                    A form will collect a visitor's name, email, feedback type
+                    and message, with browser-side storage used for the project
+                    demonstration.
+                </li>
+
+                <li>
+                    <strong>Accessibility and usability:</strong>
+                    Semantic HTML, labels, keyboard-operable controls, meaningful
+                    alternative text and responsive layouts will be used.
+                </li>
+            </ul>
+        </section>
+
+        <section id="wireframes">
+            <h2>7. Wireframes</h2>
+
+            <p>
+                The wireframes illustrate the planned arrangement of content on
+                small and large screens. Replace the image filenames below if
+                your wireframe files use different names.
+            </p>
+
+            <div class="wireframes">
+
+                <figure>
+                    <img src="images/wireframe-small.jpg" alt="Small-screen wireframe for the PKAB GAS CO. LTD website"
+                        loading="lazy">
+
+                    <figcaption>Small-screen wireframe</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/wireframe-large.jpg" alt="Large-screen wireframe for the PKAB GAS CO. LTD website"
+                        loading="lazy">
+
+                    <figcaption>Large-screen wireframe</figcaption>
+                </figure>
 
             </div>
-
-            <div id="branch-pkab-container" class="branch-grid">
-
-                <p>Loading branch information...</p>
-
-            </div>
-
         </section>
 
     </main>
 
-
-    <!-- FOOTER -->
     <footer>
-
-        <div class="footer-pkab-container">
-
-            <!-- COMPANY INFORMATION -->
-            <div class="footer-brand">
-
-                <h2>PKAB GAS CO. LTD</h2>
-
-                <p>
-                    Reliable domestic and automotive LPG solutions.
-                </p>
-
-            </div>
-
-
-            <!-- QUICK LINKS -->
-            <div class="footer-links">
-
-                <h3>Quick Links</h3>
-
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="services.html">Services &amp; Branches</a></li>
-                    <li><a href="support.html">Customer Support</a></li>
-                </ul>
-
-            </div>
-
-
-            <!-- CONTACT INFORMATION -->
-            <div class="footer-contact">
-
-                <h3>Contact Us</h3>
-
-                <p>0595163349 / 0509953102</p>
-
-                <p>
-                    <a href="mailto:pkabgasinfo@gmail.com">
-                        pkabgasinfo@gmail.com
-                    </a>
-                </p>
-
-            </div>
-
-        </div>
-
-
-        <!-- COPYRIGHT -->
-        <div class="footer-bottom">
-
-            <p>
-                &copy; <span id="current-year"></span>
-                PKAB GAS CO. LTD.
-            </p>
-
-            <a href="attributions.html">Attributions</a>
-
-        </div>
-
+        <p>
+            &copy; <span id="current-year"></span>
+            PKAB GAS CO. LTD | Website Site Plan
+        </p>
     </footer>
+
+    <script>
+        document.querySelector("#current-year").textContent =
+            new Date().getFullYear();
+    </script>
 
 </body>
 
 </html>
+```
