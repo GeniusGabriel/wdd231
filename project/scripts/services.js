@@ -1,20 +1,26 @@
 // 1. HTML ELEMENTS
+// ==========================================
 
 const branchSelect = document.querySelector("#branch-select");
 const lpgType = document.querySelector("#lpg-type");
 const quantityInput = document.querySelector("#quantity");
 const quantityLabel = document.querySelector("#quantity-label");
 const calculatorForm = document.querySelector("#calculator-form");
-const resultpkab-container = document.querySelector("#calculation-result");
-const branchpkab-container = document.querySelector("#branch-pkab-container");
+
+const calculationResult = document.querySelector("#calculation-result");
+const branchContainer = document.querySelector("#branch-container");
 
 
+// ==========================================
 // 2. STORE BRANCH DATA
+// ==========================================
 
 let branches = [];
 
 
+// ==========================================
 // 3. CREATE PRICE PREVIEW ELEMENT
+// ==========================================
 
 const pricePreview = document.createElement("p");
 
@@ -31,7 +37,9 @@ if (serviceGroup) {
 }
 
 
+// ==========================================
 // 4. FORMAT GHANA CEDI PRICES
+// ==========================================
 
 function formatPrice(price) {
     const numericPrice = Number(price);
@@ -53,21 +61,22 @@ function formatPrice(price) {
 }
 
 
+// ==========================================
 // 5. FETCH BRANCH DATA
+// ==========================================
 
 async function loadBranches() {
-
     try {
         const response = await fetch("data/branches.json");
 
         if (!response.ok) {
-            thpkab - row new Error(`HTTP error: ${response.status}`);
+            throw new Error(`HTTP error: ${ response.status } `);
         }
 
         const data = await response.json();
 
         if (!Array.isArray(data)) {
-            thpkab - row new Error("Branch data must be an array.");
+            throw new Error("Branch data must be an array.");
         }
 
         branches = data;
@@ -77,7 +86,6 @@ async function loadBranches() {
         updatePricePreview();
 
     } catch (error) {
-
         console.error("Branch loading error:", error);
 
         if (branchSelect) {
@@ -85,9 +93,9 @@ async function loadBranches() {
                 '<option value="">Unable to load branches</option>';
         }
 
-        if (resultpkab - container) {
-            resultpkab - container.textContent =
-            "Branch information could not be loaded. Please try again later.";
+        if (calculationResult) {
+            calculationResult.textContent =
+                "Branch information could not be loaded. Please try again later.";
         }
 
         if (pricePreview) {
@@ -95,51 +103,51 @@ async function loadBranches() {
                 "Branch prices are currently unavailable.";
         }
 
-        if (branchpkab - container) {
-            branchpkab - container.textContent =
-            "Branch information is currently unavailable.";
+        if (branchContainer) {
+            branchContainer.textContent =
+                "Branch information is currently unavailable.";
         }
     }
 }
 
 
+// ==========================================
 // 6. DISPLAY BRANCH OPTIONS
+// ==========================================
 
 function displayBranchOptions() {
-
     if (!branchSelect) return;
 
     branchSelect.innerHTML =
         '<option value="">Choose a branch</option>';
 
     branches.forEach((branch, index) => {
-
         const option = document.createElement("option");
 
         option.value = index;
-        option.textContent = branch.name || `Branch ${index + 1}`;
+        option.textContent = branch.name || `Branch ${ index + 1 } `;
 
         branchSelect.appendChild(option);
     });
 }
 
 
+// ==========================================
 // 7. DISPLAY BRANCH CARDS
+// ==========================================
 
 function displayBranches() {
+    if (!branchContainer) return;
 
-    if (!branchpkab - container) return;
-
-    branchpkab - container.innerHTML = "";
+    branchContainer.innerHTML = "";
 
     if (branches.length === 0) {
-        branchpkab - container.textContent =
-        "Branch information is currently unavailable.";
+        branchContainer.textContent =
+            "Branch information is currently unavailable.";
         return;
     }
 
     branches.forEach((branch) => {
-
         const card = document.createElement("article");
         card.classList.add("branch-card");
 
@@ -147,14 +155,20 @@ function displayBranches() {
         name.textContent = branch.name || "PKAB GAS Branch";
 
         const location = document.createElement("p");
-        location.innerHTML = "<strong>Location:</strong> ";
+        const locationLabel = document.createElement("strong");
+
+        locationLabel.textContent = "Location: ";
         location.append(
+            locationLabel,
             document.createTextNode(branch.location || "Contact branch")
         );
 
         const contact = document.createElement("p");
-        contact.innerHTML = "<strong>Contact:</strong> ";
+        const contactLabel = document.createElement("strong");
+
+        contactLabel.textContent = "Contact: ";
         contact.append(
+            contactLabel,
             document.createTextNode(branch.contact || "Contact the company")
         );
 
@@ -163,69 +177,63 @@ function displayBranches() {
 
         const domestic = document.createElement("p");
         domestic.textContent =
-            `Domestic LPG: ${formatPrice(branch.domesticPricePerKg)} / kg`;
+            `Domestic LPG: ${ formatPrice(branch.domesticPricePerKg) } / kg`;
 
-        const automotive = document.createElement("p");
-        automotive.textContent =
-            `Automotive LPG: ${formatPrice(branch.autoPricePerLitre)} / litre`;
+const automotive = document.createElement("p");
+automotive.textContent =
+    `Automotive LPG: ${formatPrice(branch.autoPricePerLitre)} / litre`;
 
-        prices.append(domestic, automotive);
+prices.append(domestic, automotive);
 
-        card.append(name, location, contact, prices);
+card.append(name, location, contact, prices);
 
-        branchpkab - container.appendChild(card);
+branchContainer.appendChild(card);
     });
 }
 
 
+// ==========================================
 // 8. UPDATE QUANTITY LABEL
+// ==========================================
 
 function updateQuantityLabel() {
-
     if (!lpgType || !quantityLabel || !quantityInput) return;
 
     if (lpgType.value === "domestic") {
-
         quantityLabel.textContent = "Quantity (Kilograms)";
         quantityInput.placeholder = "Enter quantity in kg";
 
     } else if (lpgType.value === "automotive") {
-
         quantityLabel.textContent = "Quantity (Litres)";
         quantityInput.placeholder = "Enter quantity in litres";
 
     } else {
-
         quantityLabel.textContent = "Enter Quantity";
         quantityInput.placeholder = "Enter quantity";
     }
 }
 
 
+// ==========================================
 // 9. UPDATE SELECTED BRANCH PRICE
+// ==========================================
 
 function updatePricePreview() {
-
-    if (!branchSelect || !lpgType) return;
+    if (!branchSelect || !lpgType || !pricePreview) return;
 
     const branchIndex = branchSelect.value;
     const selectedType = lpgType.value;
 
     if (branchIndex === "" || !selectedType) {
-
         pricePreview.textContent =
             "Select a branch and LPG service to view the price.";
-
         return;
     }
 
     const selectedBranch = branches[Number(branchIndex)];
 
     if (!selectedBranch) {
-
-        pricePreview.textContent =
-            "Please select a valid branch.";
-
+        pricePreview.textContent = "Please select a valid branch.";
         return;
     }
 
@@ -233,18 +241,16 @@ function updatePricePreview() {
     let unit;
 
     if (selectedType === "domestic") {
-
         unitPrice = selectedBranch.domesticPricePerKg;
         unit = "kg";
 
     } else if (selectedType === "automotive") {
-
         unitPrice = selectedBranch.autoPricePerLitre;
         unit = "litre";
 
     } else {
-
-        pricePreview.textContent = "Please select a valid LPG service.";
+        pricePreview.textContent =
+            "Please select a valid LPG service.";
         return;
     }
 
@@ -257,10 +263,8 @@ function updatePricePreview() {
         !Number.isFinite(numericPrice) ||
         numericPrice <= 0
     ) {
-
         pricePreview.textContent =
             "Price information is currently unavailable.";
-
         return;
     }
 
@@ -269,7 +273,9 @@ function updatePricePreview() {
 }
 
 
+// ==========================================
 // 10. HANDLE SELECTION CHANGES
+// ==========================================
 
 if (branchSelect) {
     branchSelect.addEventListener("change", updatePricePreview);
@@ -283,13 +289,22 @@ if (lpgType) {
 }
 
 
+// ==========================================
 // 11. CALCULATE LPG COST
+// ==========================================
 
 if (calculatorForm) {
-
     calculatorForm.addEventListener("submit", (event) => {
-
         event.preventDefault();
+
+        if (
+            !branchSelect ||
+            !lpgType ||
+            !quantityInput ||
+            !calculationResult
+        ) {
+            return;
+        }
 
         const branchIndex = branchSelect.value;
         const selectedType = lpgType.value;
@@ -298,10 +313,10 @@ if (calculatorForm) {
         // Validate branch selection
 
         if (branchIndex === "") {
+            calculationResult.textContent =
+                "Please select a branch.";
 
-            resultpkab - container.textContent = "Please select a branch.";
             branchSelect.focus();
-
             return;
         }
 
@@ -311,12 +326,10 @@ if (calculatorForm) {
             selectedType !== "domestic" &&
             selectedType !== "automotive"
         ) {
-
-            resultpkab - container.textContent =
-            "Please select a valid LPG service.";
+            calculationResult.textContent =
+                "Please select a valid LPG service.";
 
             lpgType.focus();
-
             return;
         }
 
@@ -327,12 +340,10 @@ if (calculatorForm) {
             !Number.isFinite(quantity) ||
             quantity <= 0
         ) {
-
-            resultpkab - container.textContent =
-            "Please enter a quantity greater than zero.";
+            calculationResult.textContent =
+                "Please enter a quantity greater than zero.";
 
             quantityInput.focus();
-
             return;
         }
 
@@ -341,10 +352,8 @@ if (calculatorForm) {
         const selectedBranch = branches[Number(branchIndex)];
 
         if (!selectedBranch) {
-
-            resultpkab - container.textContent =
-            "Please select a valid branch.";
-
+            calculationResult.textContent =
+                "Please select a valid branch.";
             return;
         }
 
@@ -355,13 +364,11 @@ if (calculatorForm) {
         let serviceName;
 
         if (selectedType === "domestic") {
-
             unitPrice = Number(selectedBranch.domesticPricePerKg);
             unit = "kg";
             serviceName = "Domestic LPG";
 
         } else {
-
             unitPrice = Number(selectedBranch.autoPricePerLitre);
             unit = "litres";
             serviceName = "Automotive LPG";
@@ -373,10 +380,8 @@ if (calculatorForm) {
             !Number.isFinite(unitPrice) ||
             unitPrice <= 0
         ) {
-
-            resultpkab - container.textContent =
-            "The price for this service is currently unavailable.";
-
+            calculationResult.textContent =
+                "The price for this service is currently unavailable.";
             return;
         }
 
@@ -384,9 +389,9 @@ if (calculatorForm) {
 
         const totalCost = quantity * unitPrice;
 
-        // Display result safely
+        // Display result
 
-        resultpkab - container.innerHTML = "";
+        calculationResult.innerHTML = "";
 
         const heading = document.createElement("h3");
         heading.textContent = "Estimated Refill Cost";
@@ -411,7 +416,7 @@ if (calculatorForm) {
         note.textContent =
             "This is an estimate based on the selected branch's listed price.";
 
-        resultpkab - container.append(
+        calculationResult.append(
             heading,
             branch,
             service,
@@ -420,12 +425,13 @@ if (calculatorForm) {
             total,
             note
         );
-
     });
 }
 
 
+// ==========================================
 // 12. INITIALIZE PAGE
+// ==========================================
 
 updateQuantityLabel();
 loadBranches();

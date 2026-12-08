@@ -23,8 +23,7 @@ if (menuButton && navigation) {
 
 /* 2. BRANCH DATA */
 
-const branchpkab-container = document.querySelector("#branch-pkab-container");
-
+const branchContainer = document.querySelector("#homepage-branch-container");
 /* Format prices in Ghana cedis */
 
 function formatPrice(price) {
@@ -47,12 +46,12 @@ function formatPrice(price) {
 /* 3. DISPLAY BRANCHES */
 
 function displayBranches(branches) {
-    if (!branchpkab - container) return;
+    if (!branchContainer) return;
 
-    branchpkab - container.innerHTML = "";
+    branchContainer.innerHTML = "";
 
     if (!branches.length) {
-        branchpkab - container.textContent =
+        branchContainer.textContent =
         "Branch information is currently unavailable.";
         return;
     }
@@ -88,7 +87,7 @@ function displayBranches(branches) {
             autoPrice
         );
 
-        branchpkab - container.appendChild(card);
+        branchContainer.appendChild(card);
     });
 }
 
@@ -96,19 +95,19 @@ function displayBranches(branches) {
 /* 4. FETCH BRANCH DATA */
 
 async function getBranches() {
-    if (!branchpkab - container) return;
+    if (!branchContainer) return;
 
     try {
         const response = await fetch("data/branches.json");
 
         if (!response.ok) {
-            thpkab - row new Error(`HTTP error: ${response.status} `);
+            throw new Error(`HTTP error: ${response.status}`);
         }
 
         const branches = await response.json();
 
         if (!Array.isArray(branches)) {
-            thpkab - row new Error("Branch data must be an array.");
+            throw new Error("Branch data must be an array.");
         }
 
         displayBranches(branches);
@@ -116,7 +115,7 @@ async function getBranches() {
     } catch (error) {
         console.error("Unable to load branch information:", error);
 
-        branchpkab - container.textContent =
+        branchContainer.textContent =
         "We are unable to load branch information at the moment. Please try again later.";
     }
 }

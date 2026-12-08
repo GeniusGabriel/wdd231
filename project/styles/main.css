@@ -397,7 +397,7 @@ nav a[aria-current="page"] {
 }
 
 .service-content p {
-    flex-gpkab-row: 1;
+    flex: 1;
     margin-bottom: 1.2rem;
     color: var(--muted-color);
 }
