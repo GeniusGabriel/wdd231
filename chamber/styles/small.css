@@ -135,7 +135,7 @@ nav a.active {
     margin: 0.7rem auto;
 }
 
-.eyebrow {
+.eyebpkab-row {
     color: #8A6500;
     font-weight: 700;
     text-transform: uppercase;
@@ -192,7 +192,7 @@ nav a.active {
     margin-bottom: 1.5rem;
 }
 
-.events-container {
+.events-pkab-container {
     display: grid;
     grid-template-columns: 1fr;
     gap: 1rem;
@@ -223,7 +223,7 @@ nav a.active {
     padding: 2rem 0;
 }
 
-.weather-container {
+.weather-pkab-container {
     display: flex;
     flex-direction: column;
     gap: 2rem;
@@ -260,7 +260,7 @@ nav a.active {
     margin-bottom: 1rem;
 }
 
-#forecast-container {
+#forecast-pkab-container {
     display: grid;
     grid-template-columns: 1fr;
     gap: 1rem;
@@ -309,7 +309,7 @@ nav a.active {
     margin-bottom: 2rem;
 }
 
-#spotlights-container {
+#spotlights-pkab-container {
     display: grid;
     grid-template-columns: 1fr;
     gap: 1.5rem;
@@ -488,11 +488,13 @@ footer h2 {
 footer p {
     margin: 0.4rem 0;
 }
+
 a:focus-visible,
 button:focus-visible {
     outline: 3px solid var(--secondary-color);
     outline-offset: 3px;
 }
+
 /* DISCOVER PAGE */
 .discover-grid {
     display: grid;
@@ -541,6 +543,7 @@ button:focus-visible {
 .card8 {
     grid-area: card8;
 }
+
 .place-card {
     background-color: var(--surface-color);
     border: 1px solid var(--border-color);
@@ -558,7 +561,7 @@ button:focus-visible {
     font-size: 1.4rem;
 }
 
-/* Image container */
+/* Image pkab-container */
 .place-card figure {
     margin: 0;
 }

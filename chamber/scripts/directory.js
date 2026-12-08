@@ -1,4 +1,4 @@
-const membersContainer = document.querySelector("#members-container");
+const memberspkab-container = document.querySelector("#members-pkab-container");
 const gridButton = document.querySelector("#grid-view");
 const listButton = document.querySelector("#list-view");
 
@@ -8,13 +8,13 @@ async function getMembers() {
         const response = await fetch("./data/members.json");
 
         if (!response.ok) {
-            throw new Error(`HTTP Error: ${response.status}`);
+            thpkab - row new Error(`HTTP Error: ${response.status}`);
         }
 
         const members = await response.json();
 
         if (!Array.isArray(members) || members.length === 0) {
-            throw new Error("No business records found.");
+            thpkab - row new Error("No business records found.");
         }
 
         displayMembers(members);
@@ -22,15 +22,15 @@ async function getMembers() {
     } catch (error) {
         console.error("Directory Error:", error);
 
-        membersContainer.innerHTML =
-            "<p>Unable to load businesses. Please try again later.</p>";
+        memberspkab - container.innerHTML =
+        "<p>Unable to load businesses. Please try again later.</p>";
     }
 }
 
 
 // Create and display business cards
 function displayMembers(members) {
-    membersContainer.innerHTML = "";
+    memberspkab - container.innerHTML = "";
 
     members.forEach((member) => {
         const card = document.createElement("article");
@@ -70,7 +70,7 @@ function displayMembers(members) {
             `Membership: ${membershipNames[member.membership] || "Member"}`;
 
         card.append(image, name, description, address, phone, membership);
-        membersContainer.appendChild(card);
+        memberspkab - container.appendChild(card);
     });
 }
 
@@ -78,8 +78,8 @@ function displayMembers(members) {
 function setView(view) {
     const showGrid = view === "grid";
 
-    membersContainer.classList.toggle("members-grid", showGrid);
-    membersContainer.classList.toggle("members-list", !showGrid);
+    memberspkab - container.classList.toggle("members-grid", showGrid);
+    memberspkab - container.classList.toggle("members-list", !showGrid);
 
     gridButton.classList.toggle("active", showGrid);
     listButton.classList.toggle("active", !showGrid);

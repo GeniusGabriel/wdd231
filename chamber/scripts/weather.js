@@ -8,13 +8,13 @@ const LONGITUDE = "-2.20";
 const currentTemp = document.querySelector('#current-temp');
 const weatherIcon = document.querySelector('#weather-icon');
 const captionDesc = document.querySelector('#weather-description');
-const forecastContainer = document.querySelector('#forecast-container');
+const forecastpkab-container = document.querySelector('#forecast-pkab-container');
 // API URL
 
 const currentWeatherUrl =
     `https://api.openweathermap.org/data/2.5/weather?lat=${LATITUDE}&lon=${LONGITUDE}&units=metric&appid=${API_KEY}`;
 const forecastUrl =
-    `https://api.openweathermap.org/data/2.5/forecast?lat=${LATITUDE}&lon=${LONGITUDE}&units=metric&appid=${API_KEY}`;    
+    `https://api.openweathermap.org/data/2.5/forecast?lat=${LATITUDE}&lon=${LONGITUDE}&units=metric&appid=${API_KEY}`;
 // Fetch weather data
 
 async function apiFetch() {
@@ -33,7 +33,7 @@ async function apiFetch() {
 
         } else {
 
-            throw new Error(await response.text());
+            thpkab - row new Error(await response.text());
 
         }
 
@@ -86,7 +86,7 @@ async function fetchForecast() {
                 item.dt_txt.includes("12:00:00")
             ).slice(0, 3);
 
-            forecastContainer.innerHTML = "";
+            forecastpkab - container.innerHTML = "";
 
             dailyForecasts.forEach(day => {
 
@@ -119,20 +119,20 @@ async function fetchForecast() {
                     <p>${description}</p>
                 `;
 
-                forecastContainer.appendChild(card);
+                forecastpkab - container.appendChild(card);
 
             });
 
         } else {
-            throw new Error("Unable to retrieve forecast data.");
+            thpkab - row new Error("Unable to retrieve forecast data.");
         }
 
     } catch (error) {
 
         console.error("Forecast error:", error);
 
-        forecastContainer.innerHTML =
-            "<p>Weather forecast is currently unavailable.</p>";
+        forecastpkab - container.innerHTML =
+        "<p>Weather forecast is currently unavailable.</p>";
 
     }
 }

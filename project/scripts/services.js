@@ -5,8 +5,8 @@ const lpgType = document.querySelector("#lpg-type");
 const quantityInput = document.querySelector("#quantity");
 const quantityLabel = document.querySelector("#quantity-label");
 const calculatorForm = document.querySelector("#calculator-form");
-const resultContainer = document.querySelector("#calculation-result");
-const branchContainer = document.querySelector("#branch-container");
+const resultpkab-container = document.querySelector("#calculation-result");
+const branchpkab-container = document.querySelector("#branch-pkab-container");
 
 
 // 2. STORE BRANCH DATA
@@ -61,13 +61,13 @@ async function loadBranches() {
         const response = await fetch("data/branches.json");
 
         if (!response.ok) {
-            throw new Error(`HTTP error: ${response.status}`);
+            thpkab - row new Error(`HTTP error: ${response.status}`);
         }
 
         const data = await response.json();
 
         if (!Array.isArray(data)) {
-            throw new Error("Branch data must be an array.");
+            thpkab - row new Error("Branch data must be an array.");
         }
 
         branches = data;
@@ -85,9 +85,9 @@ async function loadBranches() {
                 '<option value="">Unable to load branches</option>';
         }
 
-        if (resultContainer) {
-            resultContainer.textContent =
-                "Branch information could not be loaded. Please try again later.";
+        if (resultpkab - container) {
+            resultpkab - container.textContent =
+            "Branch information could not be loaded. Please try again later.";
         }
 
         if (pricePreview) {
@@ -95,9 +95,9 @@ async function loadBranches() {
                 "Branch prices are currently unavailable.";
         }
 
-        if (branchContainer) {
-            branchContainer.textContent =
-                "Branch information is currently unavailable.";
+        if (branchpkab - container) {
+            branchpkab - container.textContent =
+            "Branch information is currently unavailable.";
         }
     }
 }
@@ -128,13 +128,13 @@ function displayBranchOptions() {
 
 function displayBranches() {
 
-    if (!branchContainer) return;
+    if (!branchpkab - container) return;
 
-    branchContainer.innerHTML = "";
+    branchpkab - container.innerHTML = "";
 
     if (branches.length === 0) {
-        branchContainer.textContent =
-            "Branch information is currently unavailable.";
+        branchpkab - container.textContent =
+        "Branch information is currently unavailable.";
         return;
     }
 
@@ -173,7 +173,7 @@ function displayBranches() {
 
         card.append(name, location, contact, prices);
 
-        branchContainer.appendChild(card);
+        branchpkab - container.appendChild(card);
     });
 }
 
@@ -299,7 +299,7 @@ if (calculatorForm) {
 
         if (branchIndex === "") {
 
-            resultContainer.textContent = "Please select a branch.";
+            resultpkab - container.textContent = "Please select a branch.";
             branchSelect.focus();
 
             return;
@@ -312,8 +312,8 @@ if (calculatorForm) {
             selectedType !== "automotive"
         ) {
 
-            resultContainer.textContent =
-                "Please select a valid LPG service.";
+            resultpkab - container.textContent =
+            "Please select a valid LPG service.";
 
             lpgType.focus();
 
@@ -328,8 +328,8 @@ if (calculatorForm) {
             quantity <= 0
         ) {
 
-            resultContainer.textContent =
-                "Please enter a quantity greater than zero.";
+            resultpkab - container.textContent =
+            "Please enter a quantity greater than zero.";
 
             quantityInput.focus();
 
@@ -342,8 +342,8 @@ if (calculatorForm) {
 
         if (!selectedBranch) {
 
-            resultContainer.textContent =
-                "Please select a valid branch.";
+            resultpkab - container.textContent =
+            "Please select a valid branch.";
 
             return;
         }
@@ -374,8 +374,8 @@ if (calculatorForm) {
             unitPrice <= 0
         ) {
 
-            resultContainer.textContent =
-                "The price for this service is currently unavailable.";
+            resultpkab - container.textContent =
+            "The price for this service is currently unavailable.";
 
             return;
         }
@@ -386,7 +386,7 @@ if (calculatorForm) {
 
         // Display result safely
 
-        resultContainer.innerHTML = "";
+        resultpkab - container.innerHTML = "";
 
         const heading = document.createElement("h3");
         heading.textContent = "Estimated Refill Cost";
@@ -411,7 +411,7 @@ if (calculatorForm) {
         note.textContent =
             "This is an estimate based on the selected branch's listed price.";
 
-        resultContainer.append(
+        resultpkab - container.append(
             heading,
             branch,
             service,

@@ -26,7 +26,7 @@ async function apiFetch() {
 
         } else {
 
-            throw new Error(await response.text());
+            thpkab - row new Error(await response.text());
 
         }
 

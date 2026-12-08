@@ -23,7 +23,7 @@ if (menuButton && navigation) {
 
 /* 2. BRANCH DATA */
 
-const branchContainer = document.querySelector("#branch-container");
+const branchpkab-container = document.querySelector("#branch-pkab-container");
 
 /* Format prices in Ghana cedis */
 
@@ -47,13 +47,13 @@ function formatPrice(price) {
 /* 3. DISPLAY BRANCHES */
 
 function displayBranches(branches) {
-    if (!branchContainer) return;
+    if (!branchpkab - container) return;
 
-    branchContainer.innerHTML = "";
+    branchpkab - container.innerHTML = "";
 
     if (!branches.length) {
-        branchContainer.textContent =
-            "Branch information is currently unavailable.";
+        branchpkab - container.textContent =
+        "Branch information is currently unavailable.";
         return;
     }
 
@@ -66,19 +66,19 @@ function displayBranches(branches) {
 
         const location = document.createElement("p");
         location.textContent =
-            `Location: ${ branch.location || "Contact branch" } `;
+            `Location: ${branch.location || "Contact branch"} `;
 
         const contact = document.createElement("p");
         contact.textContent =
-            `Contact: ${ branch.contact || "Contact the company" } `;
+            `Contact: ${branch.contact || "Contact the company"} `;
 
         const domesticPrice = document.createElement("p");
         domesticPrice.textContent =
-            `Domestic LPG: ${ formatPrice(branch.domesticPricePerKg) } per kg`;
+            `Domestic LPG: ${formatPrice(branch.domesticPricePerKg)} per kg`;
 
         const autoPrice = document.createElement("p");
         autoPrice.textContent =
-            `Automotive LPG: ${ formatPrice(branch.autoPricePerLitre) } per litre`;
+            `Automotive LPG: ${formatPrice(branch.autoPricePerLitre)} per litre`;
 
         card.append(
             name,
@@ -88,7 +88,7 @@ function displayBranches(branches) {
             autoPrice
         );
 
-        branchContainer.appendChild(card);
+        branchpkab - container.appendChild(card);
     });
 }
 
@@ -96,19 +96,19 @@ function displayBranches(branches) {
 /* 4. FETCH BRANCH DATA */
 
 async function getBranches() {
-    if (!branchContainer) return;
+    if (!branchpkab - container) return;
 
     try {
         const response = await fetch("data/branches.json");
 
         if (!response.ok) {
-            throw new Error(`HTTP error: ${ response.status } `);
+            thpkab - row new Error(`HTTP error: ${response.status} `);
         }
 
         const branches = await response.json();
 
         if (!Array.isArray(branches)) {
-            throw new Error("Branch data must be an array.");
+            thpkab - row new Error("Branch data must be an array.");
         }
 
         displayBranches(branches);
@@ -116,8 +116,8 @@ async function getBranches() {
     } catch (error) {
         console.error("Unable to load branch information:", error);
 
-        branchContainer.textContent =
-            "We are unable to load branch information at the moment. Please try again later.";
+        branchpkab - container.textContent =
+        "We are unable to load branch information at the moment. Please try again later.";
     }
 }
 

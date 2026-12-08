@@ -14,7 +14,7 @@
 
     nav {
         display: flex;
-        flex-direction: row;
+        flex-direction: pkab-row;
         justify-content: flex-end;
         margin: 0 auto;
         padding: 0 1rem;
@@ -50,19 +50,19 @@
         font-size: 2.8rem;
     }
 
-    .events-container {
+    .events-pkab-container {
         grid-template-columns: repeat(2, 1fr);
         gap: 1.5rem;
     }
 
-    .weather-container {
+    .weather-pkab-container {
         display: grid;
         grid-template-columns: 1fr 2fr;
         gap: 2rem;
         align-items: start;
     }
 
-    #forecast-container {
+    #forecast-pkab-container {
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 1rem;
     }
@@ -73,7 +73,7 @@
 
     /* BUSINESS SPOTLIGHTS */
 
-    #spotlights-container {
+    #spotlights-pkab-container {
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 2rem;
     }
@@ -100,7 +100,7 @@
     /* DIRECTORY */
 
     .directory-controls {
-        flex-direction: row;
+        flex-direction: pkab-row;
         justify-content: space-between;
     }
 
@@ -118,7 +118,7 @@
     /* FOOTER */
 
     .footer-content {
-        flex-direction: row;
+        flex-direction: pkab-row;
         justify-content: space-between;
         align-items: flex-start;
         gap: 2rem;
@@ -142,6 +142,7 @@
     }
 
 }
+
 /* TABLET: TWO COLUMNS */
 @media screen and (min-width: 768px) {
     .discover-grid {
@@ -167,6 +168,7 @@
             "card7 card8 .";
     }
 }
+
 @media screen and (min-width: 641px) and (hover: hover) {
 
     .discover-grid figure {

@@ -6,7 +6,7 @@
 /* JOIN SECTION */
 
 .join-section {
-padding: 2rem 0;
+    padding: 2rem 0;
 }
 
 .join-section h2 {
@@ -14,83 +14,83 @@ padding: 2rem 0;
 }
 
 .join-layout {
-display: grid;
-grid-template-columns: 1fr;
-gap: 2rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
 }
 
 /* =========================================
    APPLICATION FORM
 ========================================= */
 
-.form-container {
-background: var(--surface-color);
-padding: 1.5rem;
-border-radius: 12px;
-border: 1px solid var(--border-color);
+.form-pkab-container {
+    background: var(--surface-color);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
 }
 
-.form-container > p {
-color: var(--muted-color);
-margin-bottom: 1.5rem;
+.form-pkab-container>p {
+    color: var(--muted-color);
+    margin-bottom: 1.5rem;
 }
 
-.form-container form {
-display: flex;
-flex-direction: column;
-gap: 1.2rem;
+.form-pkab-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
 }
 
-.form-container label {
-display: flex;
-flex-direction: column;
-gap: 0.5rem;
-font-weight: 600;
-color: var(--primary-dark);
+.form-pkab-container label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-weight: 600;
+    color: var(--primary-dark);
 }
 
-.form-container input[type ="text"],
-.form-container input[type ="email"],
-.form-container input[type ="tel"],
-.form-container select,
-.form-container textarea {
-width: 100%;
-padding: 0.85rem;
-border: 1px solid var(--border-color);
-border-radius: 6px;
-font-family: var(--body-font);
-font-size: 1rem;
-background: var(--background-color);
-color: var(--text-color);
+.form-pkab-container input[type="text"],
+.form-pkab-container input[type="email"],
+.form-pkab-container input[type="tel"],
+.form-pkab-container select,
+.form-pkab-container textarea {
+    width: 100%;
+    padding: 0.85rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    background: var(--background-color);
+    color: var(--text-color);
 }
 
-.form-container input:focus,
-.form-container select:focus,
-.form-container textarea:focus {
-outline: 2px solid var(--secondary-color);
-border-color: var(--primary-color);
+.form-pkab-container input:focus,
+.form-pkab-container select:focus,
+.form-pkab-container textarea:focus {
+    outline: 2px solid var(--secondary-color);
+    border-color: var(--primary-color);
 }
 
-.form-container textarea {
-resize: vertical;
-min-height: 120px;
+.form-pkab-container textarea {
+    resize: vertical;
+    min-height: 120px;
 }
 
 /* SUBMIT BUTTON */
 
-.form-container input[type = "submit"] {
-background: var(--primary-color);
-color: #FFFFFF;
-border: none;
-padding: 1rem;
+.form-pkab-container input[type="submit"] {
+    background: var(--primary-color);
+    color: #FFFFFF;
+    border: none;
+    padding: 1rem;
     border-radius: 6px;
     font-size: 1rem;
     font-weight: 700;
-cursor: pointer;
-transition: background 0.3s ease;
+    cursor: pointer;
+    transition: background 0.3s ease;
 }
 
-.form-container input[type = "submit"]:hover {
+.form-pkab-container input[type="submit"]:hover {
     background: var(--primary-dark);
 }
 
@@ -99,31 +99,31 @@ transition: background 0.3s ease;
 ========================================= */
 
 .membership-cards {
-display: flex;
-flex-direction: column;
-gap: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
 }
 
-.membership-cards > h2 {
-margin-bottom: 0.5rem;
+.membership-cards>h2 {
+    margin-bottom: 0.5rem;
 }
 
 .membership-card {
-background: var(--background-color);
-border: 1px solid var(--border-color);
-border-left: 5px solid var(--secondary-color);
-border-radius: 10px;
-padding: 1.5rem;
-box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
-animation: cardEntrance 0.8s ease both;
+    background: var(--background-color);
+    border: 1px solid var(--border-color);
+    border-left: 5px solid var(--secondary-color);
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    animation: cardEntrance 0.8s ease both;
 }
 
 .membership-card h3 {
-margin-top: 0;
+    margin-top: 0;
 }
 
 .membership-card p {
-color: var(--muted-color);
+    color: var(--muted-color);
 }
 
 .membership-card a {
@@ -158,18 +158,15 @@ color: var(--muted-color);
     animation-delay: 0.4s;
 }
 
-@keyframes cardEntrance
-{
-    from
-    {
-    opacity: 0;
-    transform: translateY(30px);
+@keyframes cardEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
     }
 
-    to
-    {
-    opacity: 1;
-    transform: translateY(0);
+    to {
+        opacity: 1;
+        transform: translateY(0);
     }
 }
 
@@ -178,24 +175,22 @@ color: var(--muted-color);
 ========================================= */
 
 dialog {
-width: min(90%, 450px);
-padding: 2rem;
-border: none;
-border-radius: 12px;
-box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    width: min(90%, 450px);
+    padding: 2rem;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
 }
 
 dialog::backdrop {
-background: rgba(0, 0, 0, 0.6);
+    background: rgba(0, 0, 0, 0.6);
 }
 
-dialog h2
-{
+dialog h2 {
     margin-top: 0;
 }
 
-dialog button
-{
+dialog button {
     background: var(--primary-color);
     color: white;
     border: none;
@@ -213,15 +208,16 @@ dialog button:hover {
    ACCESSIBILITY
 ========================================= */
 
-.form-container input:focus-visible,
-.form-container select:focus-visible,
-.form-container textarea:focus-visible,
-.form-container button:focus-visible,
+.form-pkab-container input:focus-visible,
+.form-pkab-container select:focus-visible,
+.form-pkab-container textarea:focus-visible,
+.form-pkab-container button:focus-visible,
 .membership-card a:focus-visible,
 dialog button:focus-visible {
-outline: 3px solid var(--secondary-color);
-outline-offset: 3px;
+    outline: 3px solid var(--secondary-color);
+    outline-offset: 3px;
 }
+
 /* =====================================
    JOIN PAGE - DESKTOP LAYOUT
 ===================================== */
@@ -235,6 +231,7 @@ outline-offset: 3px;
         grid-template-columns: 1fr;
         gap: 1rem;
     }
+
     .join-layout {
         grid-template-columns: 1.5fr 1fr;
         gap: 2rem;
@@ -242,6 +239,7 @@ outline-offset: 3px;
     }
 
 }
+
 /* =====================================
    THANK YOU PAGE
 ===================================== */
@@ -255,7 +253,7 @@ outline-offset: 3px;
     background-color: var(--surface-color);
 }
 
-.thankyou-container {
+.thankyou-pkab-container {
     width: 100%;
     max-width: 750px;
     padding: 2rem;
@@ -267,14 +265,14 @@ outline-offset: 3px;
 }
 
 /* Main heading */
-.thankyou-container h1 {
+.thankyou-pkab-container h1 {
     color: var(--primary-color);
     text-align: center;
     margin-bottom: 1rem;
 }
 
 /* Confirmation message */
-.thankyou-container>p {
+.thankyou-pkab-container>p {
     text-align: center;
     color: var(--muted-color);
     line-height: 1.7;
@@ -282,7 +280,7 @@ outline-offset: 3px;
 }
 
 /* Application summary heading */
-.thankyou-container h2 {
+.thankyou-pkab-container h2 {
     color: var(--primary-color);
     border-bottom: 2px solid var(--secondary-color);
     padding-bottom: 0.7rem;
@@ -316,7 +314,7 @@ outline-offset: 3px;
 }
 
 /* Return homepage button */
-.thankyou-container .cta-button {
+.thankyou-pkab-container .cta-button {
     display: block;
     width: fit-content;
     margin: 0 auto;
@@ -330,10 +328,11 @@ outline-offset: 3px;
     transition: background-color 0.3s ease;
 }
 
-.thankyou-container .cta-button:hover {
+.thankyou-pkab-container .cta-button:hover {
     background-color: var(--primary-color);
     color: white;
 }
+
 /* =====================================
    THANK YOU PAGE - DESKTOP
 ===================================== */
@@ -344,7 +343,7 @@ outline-offset: 3px;
         padding: 4rem 2rem;
     }
 
-    .thankyou-container {
+    .thankyou-pkab-container {
         padding: 3rem;
     }
 

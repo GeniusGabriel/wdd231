@@ -4,9 +4,9 @@
 // ============================================
 
 
-// Select the HTML container
-const spotlightsContainer = document.querySelector(
-    "#spotlights-container"
+// Select the HTML pkab-container
+const spotlightspkab-container = document.querySelector(
+    "#spotlights-pkab-container"
 );
 
 
@@ -23,7 +23,7 @@ async function getSpotlights() {
 
         // Check if request was successful
         if (!response.ok) {
-            throw new Error(`HTTP Error: ${response.status}`);
+            thpkab - row new Error(`HTTP Error: ${response.status}`);
         }
 
         // Convert response into JavaScript data
@@ -31,7 +31,7 @@ async function getSpotlights() {
 
         // Validate JSON data
         if (!Array.isArray(members) || members.length === 0) {
-            throw new Error("No business records found.");
+            thpkab - row new Error("No business records found.");
         }
 
 
@@ -72,8 +72,8 @@ async function getSpotlights() {
 
         console.error("Spotlights Error:", error);
 
-        spotlightsContainer.innerHTML =
-            "<p>Unable to load business spotlights. Please try again later.</p>";
+        spotlightspkab - container.innerHTML =
+        "<p>Unable to load business spotlights. Please try again later.</p>";
 
     }
 
@@ -87,14 +87,14 @@ async function getSpotlights() {
 function displaySpotlights(members) {
 
     // Clear previous content
-    spotlightsContainer.innerHTML = "";
+    spotlightspkab - container.innerHTML = "";
 
 
     // Check if there are eligible businesses
     if (members.length === 0) {
 
-        spotlightsContainer.textContent =
-            "No Silver or Gold members available.";
+        spotlightspkab - container.textContent =
+        "No Silver or Gold members available.";
 
         return;
 
@@ -227,7 +227,7 @@ function displaySpotlights(members) {
         // ADD CARD TO HOMEPAGE
         // ============================================
 
-        spotlightsContainer.appendChild(card);
+        spotlightspkab - container.appendChild(card);
 
     });
 

@@ -1,6 +1,6 @@
 // 1. HTML ELEMENTS
 
-const safetyContainer = document.querySelector("#safety-container");
+const safetypkab-container = document.querySelector("#safety-pkab-container");
 const feedbackForm = document.querySelector("#feedback-form");
 const currentYear = document.querySelector("#current-year");
 
@@ -47,20 +47,20 @@ let lastFocusedButton = null;
 
 async function loadSafetyGuidelines() {
 
-    if (!safetyContainer) return;
+    if (!safetypkab - container) return;
 
     try {
 
         const response = await fetch("data/safety.json");
 
         if (!response.ok) {
-            throw new Error(`HTTP error: ${ response.status } `);
+            thpkab - row new Error(`HTTP error: ${response.status} `);
         }
 
         const data = await response.json();
 
         if (!Array.isArray(data)) {
-            throw new Error("Safety information must be an array.");
+            thpkab - row new Error("Safety information must be an array.");
         }
 
         safetyGuidelines = data;
@@ -71,8 +71,8 @@ async function loadSafetyGuidelines() {
 
         console.error("Safety information error:", error);
 
-        safetyContainer.textContent =
-            "Safety information is currently unavailable. Please try again later.";
+        safetypkab - container.textContent =
+        "Safety information is currently unavailable. Please try again later.";
     }
 }
 
@@ -81,14 +81,14 @@ async function loadSafetyGuidelines() {
 
 function displaySafetyGuidelines() {
 
-    if (!safetyContainer) return;
+    if (!safetypkab - container) return;
 
-    safetyContainer.innerHTML = "";
+    safetypkab - container.innerHTML = "";
 
     if (safetyGuidelines.length === 0) {
 
-        safetyContainer.textContent =
-            "No safety information is currently available.";
+        safetypkab - container.textContent =
+        "No safety information is currently available.";
 
         return;
     }
@@ -123,16 +123,16 @@ function displaySafetyGuidelines() {
             button
         );
 
-        safetyContainer.appendChild(card);
+        safetypkab - container.appendChild(card);
     });
 }
 
 
 // 6. DISPLAY SAFETY DETAILS IN MODAL
 
-if (safetyContainer) {
+if (safetypkab - container) {
 
-    safetyContainer.addEventListener("click", (event) => {
+    safetypkab - container.addEventListener("click", (event) => {
 
         if (!(event.target instanceof Element)) return;
 
@@ -239,7 +239,7 @@ if (feedbackForm) {
                 JSON.parse(localStorage.getItem("pkabFeedback") || "[]");
 
             if (!Array.isArray(existingFeedback)) {
-                throw new Error("Stored feedback data is invalid.");
+                thpkab - row new Error("Stored feedback data is invalid.");
             }
 
 

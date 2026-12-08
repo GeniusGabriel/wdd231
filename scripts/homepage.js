@@ -103,7 +103,7 @@ const courses = [
     }
 ]
 
-const courseContainer = document.querySelector('.cert-list');
+const coursepkab-container = document.querySelector('.cert-list');
 const filterAllpkab-btn = document.querySelector('#all-pkab-btn');
 const filterWddpkab-btn = document.querySelector('#wdd-pkab-btn');
 const filterCsepkab-btn = document.querySelector('#cse-pkab-btn');
@@ -111,9 +111,9 @@ const totalCreditsEl = document.querySelector('.cert-credits');
 
 // Function to display courses dynamically
 function displayCourses(filteredCourses) {
-    if (!courseContainer) return;
+    if (!coursepkab - container) return;
 
-    courseContainer.innerHTML = '';
+    coursepkab - container.innerHTML = '';
 
     filteredCourses.forEach(course => {
         const courseCard = document.createElement('div');
@@ -127,7 +127,7 @@ function displayCourses(filteredCourses) {
             courseCard.innerHTML = `${course.subject} ${course.number}`;
         }
 
-        courseContainer.appendChild(courseCard);
+        coursepkab - container.appendChild(courseCard);
     });
 
     // Calculate and display total credits

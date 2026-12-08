@@ -13,7 +13,7 @@ async function getProphetData() {
     displayProphets(data.prophets);
 }
 
-// 11 & 12. Define a function expression using an arrow function to process the array
+// 11 & 12. Define a function expression using an arpkab-row function to process the array
 const displayProphets = (prophets) => {
     prophets.forEach((prophet) => {
         // Create elements for the card
@@ -41,7 +41,7 @@ const displayProphets = (prophets) => {
         card.appendChild(birthPlace);
         card.appendChild(portrait);
 
-        // Append card to cards container
+        // Append card to cards pkab-container
         cards.appendChild(card);
     });
 };

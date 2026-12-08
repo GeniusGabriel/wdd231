@@ -11,7 +11,7 @@
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .header-container {
+    .header-pkab-container {
         gap: 0.8rem;
     }
 
@@ -24,7 +24,7 @@
 
 @media (max-width: 768px) {
 
-    .header-container {
+    .header-pkab-container {
         flex-wrap: wrap;
         padding: 0.8rem 0;
     }
@@ -99,7 +99,7 @@
         max-width: 500px;
     }
 
-    .footer-container {
+    .footer-pkab-container {
         flex-direction: column;
     }
 
@@ -120,7 +120,7 @@
         font-size: 1.8rem;
     }
 
-    #estimator-container {
+    #estimator-pkab-container {
         padding: 1.2rem;
     }
 
