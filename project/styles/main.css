@@ -172,7 +172,7 @@ nav a[aria-current="page"] {
 
 /* 4. BUTTONS */
 
-.btn {
+.pkab-btn {
     display: inline-block;
     padding: 0.8rem 1.4rem;
     border: 0;
@@ -186,25 +186,25 @@ nav a[aria-current="page"] {
         transform 0.2s ease;
 }
 
-.btn:hover {
+.pkab-btn:hover {
     transform: translateY(-2px);
 }
 
-.btn-primary {
+.pkab-btn-primary {
     background-color: var(--primary-color);
     color: #FFFFFF;
 }
 
-.btn-primary:hover {
+.pkab-btn-primary:hover {
     background-color: var(--primary-dark);
 }
 
-.btn-secondary {
+.pkab-btn-secondary {
     background-color: var(--secondary-color);
     color: var(--text-color);
 }
 
-.btn-secondary:hover {
+.pkab-btn-secondary:hover {
     background-color: #D9B900;
 }
 
@@ -619,7 +619,7 @@ nav a[aria-current="page"] {
     border-color: var(--primary-color);
 }
 
-#calculator-form .btn,
+#calculator-form .pkab-btn,
 .calculate-button {
     width: 100%;
     min-height: 48px;
@@ -630,7 +630,7 @@ nav a[aria-current="page"] {
     font-weight: 700;
 }
 
-#calculator-form .btn:hover,
+#calculator-form .pkab-btn:hover,
 .calculate-button:hover {
     background-color: var(--primary-dark);
 }
@@ -768,7 +768,7 @@ nav a[aria-current="page"] {
     border-radius: 10px;
 }
 
-.feedback-section .btn {
+.feedback-section .pkab-btn {
     width: 100%;
     border: 0;
     cursor: pointer;
@@ -876,8 +876,8 @@ nav a[aria-current="page"] {
     color: var(--muted-color);
 }
 
-.thankyou-card .btn,
-.thankyou-content .btn {
+.thankyou-card .pkab-btn,
+.thankyou-content .pkab-btn {
     display: inline-block;
     padding: 0.9rem 1.8rem;
     background-color: var(--primary-color);
@@ -886,8 +886,8 @@ nav a[aria-current="page"] {
     font-weight: 700;
 }
 
-.thankyou-card .btn:hover,
-.thankyou-content .btn:hover {
+.thankyou-card .pkab-btn:hover,
+.thankyou-content .pkab-btn:hover {
     background-color: var(--primary-dark);
 }
 
@@ -1035,10 +1035,6 @@ footer a {
 
 footer a:hover {
     text-decoration: underline;
-}
-
-.footer-links a {
-    color: #FFFFFF;
 }
 
 .footer-bottom {

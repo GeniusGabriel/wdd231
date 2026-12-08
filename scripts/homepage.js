@@ -104,9 +104,9 @@ const courses = [
 ]
 
 const courseContainer = document.querySelector('.cert-list');
-const filterAllBtn = document.querySelector('#all-btn');
-const filterWddBtn = document.querySelector('#wdd-btn');
-const filterCseBtn = document.querySelector('#cse-btn');
+const filterAllpkab-btn = document.querySelector('#all-pkab-btn');
+const filterWddpkab-btn = document.querySelector('#wdd-pkab-btn');
+const filterCsepkab-btn = document.querySelector('#cse-pkab-btn');
 const totalCreditsEl = document.querySelector('.cert-credits');
 
 // Function to display courses dynamically
@@ -141,12 +141,12 @@ function displayCourses(filteredCourses) {
 displayCourses(courses);
 
 // Event Listeners for Filter Buttons (if you assign IDs to them in HTML)
-if (filterAllBtn) {
-    filterAllBtn.addEventListener('click', () => displayCourses(courses));
+if (filterAllpkab - btn) {
+    filterAllpkab - btn.addEventListener('click', () => displayCourses(courses));
 }
-if (filterWddBtn) {
-    filterWddBtn.addEventListener('click', () => displayCourses(courses.filter(c => c.subject === 'WDD')));
+if (filterWddpkab - btn) {
+    filterWddpkab - btn.addEventListener('click', () => displayCourses(courses.filter(c => c.subject === 'WDD')));
 }
-if (filterCseBtn) {
-    filterCseBtn.addEventListener('click', () => displayCourses(courses.filter(c => c.subject === 'CSE')));
+if (filterCsepkab - btn) {
+    filterCsepkab - btn.addEventListener('click', () => displayCourses(courses.filter(c => c.subject === 'CSE')));
 }
