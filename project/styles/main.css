@@ -1046,4 +1046,30 @@ footer a:hover {
     flex-wrap: wrap;
     gap: 1rem;
     border-top: 1px solid rgba(255, 255, 255, 0.25);
+
+}
+/* VIDEO PRESENTATION LINK */
+
+.video-presentation {
+    text-align: center;
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.video-presentation a {
+    display: inline-block;
+    color: #ffdf00;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 0.7rem 1.3rem;
+    border: 2px solid #ffdf00;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.video-presentation a:hover,
+.video-presentation a:focus {
+    background-color: #ffdf00;
+    color: #064b00;
 }
